@@ -10,11 +10,12 @@ on:
         description: "Create stubs for the following Mechanical version:"
         type: choice
         options:
+          - '271'
           - '261'
           - '252'
           - '251'
           - '242'
-        default: '261'
+        default: '271'
       python-version:
         description: "Create stubs using the following python version:"
         type: choice
@@ -33,7 +34,7 @@ on:
 env:
   MAIN_PYTHON_VERSION: '3.12'
   DEBIAN_FRONTEND: 'noninteractive'
-  DEFAULT_MECHANICAL_VERSION: '252'
+  DEFAULT_MECHANICAL_VERSION: '271'
   PACKAGE_NAME: ansys-mechanical-stubs
   PACKAGE_NAMESPACE: ansys.mechanical.stubs
   PACKAGE_PATH: src/ansys/mechanical/stubs
