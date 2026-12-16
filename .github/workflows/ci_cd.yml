@@ -409,6 +409,15 @@ jobs:
         python-version: ${{ env.MAIN_PYTHON_VERSION }}
         mechanical-revn: "v261"
 
+    - name: "Download v271 stubs"
+      if: github.event_name != 'workflow_dispatch'
+      uses: ./.github/workflows/setup-stubs/
+      with:
+        folder-pattern: "v271-${{ env.MAIN_PYTHON_VERSION }}"
+        package-path: "${{ env.PACKAGE_PATH }}"
+        python-version: ${{ env.MAIN_PYTHON_VERSION }}
+        mechanical-revn: "v271"
+
     - name: "Stage generated stubs for packaging"
       run: |
         git add ${{ env.PACKAGE_PATH }}
