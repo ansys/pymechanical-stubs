@@ -1,11 +1,11 @@
 [build-system]
-requires = ["flit_core >=3.2,<4"]
+requires = ["flit_core >=3.2,<5"]
 build-backend = "flit_core.buildapi"
 
 [project]
 # Check https://flit.readthedocs.io/en/latest/pyproject_toml.html for all available sections
 name = "ansys-mechanical-stubs"
-version = "0.1.15"
+version = "0.1.16"
 description = "Mechanical scripting API stubs for PyMechanical."
 readme = "README.rst"
 requires-python = ">=3.10,<4"
@@ -32,22 +32,22 @@ build = [
 ]
 doc = [
     "ansys-sphinx-theme[autoapi]==1.9.0",
-    "ansys-tools-common==0.5.1",
+    "ansys-tools-common==0.5.4",
     "sphinx-copybutton==0.5.2",
     "sphinx-notfound-page==1.1.0",
     "autodoc_pydantic==2.2.0",
     "jupyter_sphinx==0.5.3",
-    "numpydoc==1.10.0",
+    "numpydoc==1.11.0",
     "sphinx-autodoc-typehints==3.0.1",
     "sphinxcontrib-globalsubs==1.1.0",
-    "sphinxcontrib-httpdomain==2.0.0",
-    "sphinx-markdown-builder==0.6.10",
+    "sphinxcontrib-httpdomain==2.2.1",
+    "sphinx-markdown-builder==0.6.11",
     "sphinxnotes-strike==1.2.1",
 ]
 tests = [
-    "pytest==9.1.1",
+    "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "pyright==1.1.411",
+    "pyright==1.1.414",
 ]
 
 [project.urls]

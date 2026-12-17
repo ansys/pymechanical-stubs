@@ -100,9 +100,9 @@ jobs:
       pull-requests: write
     runs-on: ubuntu-latest
     steps:
-    - uses: ansys/actions/doc-changelog@9dc4e3161033d2c2485fbf9687d40cfb7a661fb2 # v10.3.6
+    - uses: ansys/actions/doc-changelog@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
       with:
         token: ${{ secrets.PYANSYS_CI_BOT_TOKEN }}
-        use-conventional-commits: true
+        use-pull-request-title: true
         bot-user: ${{ secrets.PYANSYS_CI_BOT_USERNAME }}
         bot-email: ${{ secrets.PYANSYS_CI_BOT_EMAIL }}
