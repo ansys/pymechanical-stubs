@@ -1,0 +1,151 @@
+.. vale off
+
+
+
+:class:`Dataset2D`
+==================
+
+.. py:class:: ansys.mechanical.stubs.v261.Ansys.Mechanical.DataModel.Utilities.Dataset.Dataset2D(x_var: Ansys.Mechanical.DataModel.Utilities.Charts.ChartVariable, y_var: Ansys.Mechanical.DataModel.Utilities.Charts.ChartVariable)
+              Dataset2D(x_vals: Iterable[Any], y_vals: Iterable[Any])
+
+   Bases: :py:obj:`object`
+
+
+   
+   A class to reference the dataset object.
+   A dataset object is regarded as pure mathematical data containing X and Y values.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: Dataset2D
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Equals`
+            - Equals method.
+          * - :py:attr:`~GetHashCode`
+            - GetHashCode method.
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~XAxisVals`
+            - Gets the X axis variable for the dataset.
+          * - :py:attr:`~YAxisVals`
+            - Gets the Y axis variable for the dataset.
+
+
+
+
+
+
+
+Property detail
+---------------
+.. py:property:: XAxisVals
+   :type: Optional[Ansys.Mechanical.DataModel.Utilities.Charts.ChartVariable]
+
+
+   
+   Gets the X axis variable for the dataset.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: YAxisVals
+   :type: Optional[Ansys.Mechanical.DataModel.Utilities.Charts.ChartVariable]
+
+
+   
+   Gets the Y axis variable for the dataset.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+
+Method detail
+-------------
+.. py:method:: Equals(obj: Any) -> bool
+
+   
+   Equals method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: GetHashCode() -> int
+
+   
+   GetHashCode method.
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+.. vale on

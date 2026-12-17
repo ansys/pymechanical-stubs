@@ -1,0 +1,174 @@
+.. vale off
+
+
+
+:class:`AMBuildSequence`
+========================
+
+.. py:class:: ansys.mechanical.stubs.v261.Ansys.ACT.Automation.Mechanical.AdditiveManufacturing.AMBuildSequence(amProcessSettings: Ansys.Common.Interop.DSObjectsAuto.IDSAMProcessSettingsAuto)
+
+   Bases: :py:obj:`object`
+
+
+   
+   An AM build sequence contains a minimum of two steps - a heating step followed by a dwell step.
+
+   All sequences must begin with a heat step and end with a dwell step.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: AMBuildSequence
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~GetStep`
+            - Gets the build sequence step at the 1-based step number.
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~CombineSteps`
+            - Gets or sets the Combine Sequence Steps flag. [Default = False]
+          * - :py:attr:`~CombinedDurationType`
+            - Gets or sets the combined heating duration type.  [Default = ScanTime]
+          * - :py:attr:`~NumberOfSteps`
+            - Gets or sets the number of steps in the build sequence. [Default = 2, Minimum = 2, Maximum = 31]
+
+
+
+
+
+
+
+Property detail
+---------------
+.. py:property:: CombineSteps
+   :type: Optional[bool]
+
+
+   
+   Gets or sets the Combine Sequence Steps flag. [Default = False]
+
+   An exception is thrown if the EnableBuildSequence property is not True.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: CombinedDurationType
+   :type: Optional[Ansys.Mechanical.DataModel.Enums.AMHeatingDurationType]
+
+
+   
+   Gets or sets the combined heating duration type.  [Default = ScanTime]
+
+   An exception is thrown if the EnableBuildSequence property is not True.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: NumberOfSteps
+   :type: Optional[int]
+
+
+   
+   Gets or sets the number of steps in the build sequence. [Default = 2, Minimum = 2, Maximum = 31]
+
+   An exception is thrown if the EnableBuildSequence property is not True. An exception is also thrown
+   if the value is less than 2 or greater than 31.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+
+Method detail
+-------------
+.. py:method:: GetStep(stepNumber: int) -> Ansys.ACT.Automation.Mechanical.AdditiveManufacturing.AMBuildSequenceStep
+
+.. code-block:: text
+
+   Gets the build sequence step at the 1-based step number.
+
+   An exception is thrown if the stepNumber is less than 1 or greater than the number of steps. An exception is
+   also thrown if the EnableBuildSequence property is not True.
+..
+       !! processed by numpydoc !!
+
+
+
+.. vale on

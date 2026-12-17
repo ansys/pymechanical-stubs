@@ -1,0 +1,96 @@
+.. vale off
+
+
+
+:class:`SolveProcessSiteType`
+=============================
+
+.. py:class:: ansys.mechanical.stubs.v261.Ansys.Mechanical.DataModel.Enums.SolveProcessSiteType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Specifies the SolveProcessSiteType.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: SolveProcessSiteType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~SolveOnCE`
+            - 
+          * - :py:attr:`~SolveOnLSFCluster`
+            - 
+          * - :py:attr:`~SolveOnLocalMachine`
+            - 
+          * - :py:attr:`~SolveOnRSM`
+            - 
+          * - :py:attr:`~SolveOnUNIXServer`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: SolveOnCE
+   :value: 3
+
+
+.. py:attribute:: SolveOnLSFCluster
+   :value: 1
+
+
+.. py:attribute:: SolveOnLocalMachine
+   :value: 0
+
+
+.. py:attribute:: SolveOnRSM
+   :value: 4
+
+
+.. py:attribute:: SolveOnUNIXServer
+   :value: 2
+
+
+
+
+
+
+.. vale on

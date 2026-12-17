@@ -1,0 +1,89 @@
+.. vale off
+
+
+
+:class:`AMDisplayType`
+======================
+
+.. py:class:: ansys.mechanical.stubs.v261.Ansys.Mechanical.DataModel.Enums.AMDisplayType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: AMDisplayType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Geometry`
+            - 
+          * - :py:attr:`~KnockdownFactors`
+            - 
+          * - :py:attr:`~Mesh`
+            - 
+          * - :py:attr:`~StrainScalingFactors`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: Geometry
+   :value: 0
+
+
+.. py:attribute:: KnockdownFactors
+   :value: 2
+
+
+.. py:attribute:: Mesh
+   :value: 1
+
+
+.. py:attribute:: StrainScalingFactors
+   :value: 3
+
+
+
+
+
+
+.. vale on

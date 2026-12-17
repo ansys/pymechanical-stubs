@@ -1,0 +1,96 @@
+.. vale off
+
+
+
+:class:`MorphingBiasingType`
+============================
+
+.. py:class:: ansys.mechanical.stubs.v261.Ansys.Mechanical.DataModel.MechanicalEnums.MeshWorkflow.MorphingBiasingType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   This enum specifies the biasing type to apply for the morphing operation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: MorphingBiasingType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Disabled`
+            - 
+          * - :py:attr:`~PreserveFixed`
+            - 
+          * - :py:attr:`~PreserveFixedAndMovable`
+            - 
+          * - :py:attr:`~PreserveMovable`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: Disabled
+   :value: 1
+
+
+.. py:attribute:: PreserveFixed
+   :value: 2
+
+
+.. py:attribute:: PreserveFixedAndMovable
+   :value: 4
+
+
+.. py:attribute:: PreserveMovable
+   :value: 3
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

@@ -1,0 +1,108 @@
+.. vale off
+
+
+
+:class:`MarkerShape`
+====================
+
+.. py:class:: ansys.mechanical.stubs.v261.Ansys.Mechanical.DataModel.MechanicalEnums.Charts.Dataset2D.MarkerShape(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   An enum that allows user to control the shape of dataset markers on the chart. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: MarkerShape
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Circle`
+            - 
+          * - :py:attr:`~EmptySquare`
+            - 
+          * - :py:attr:`~PointStyleRhomb`
+            - 
+          * - :py:attr:`~PointStyleX`
+            - 
+          * - :py:attr:`~Square`
+            - 
+          * - :py:attr:`~Triangle`
+            - 
+          * - :py:attr:`~VerticalLine`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: Circle
+   :value: 0
+
+
+.. py:attribute:: EmptySquare
+   :value: 3
+
+
+.. py:attribute:: PointStyleRhomb
+   :value: 6
+
+
+.. py:attribute:: PointStyleX
+   :value: 7
+
+
+.. py:attribute:: Square
+   :value: 1
+
+
+.. py:attribute:: Triangle
+   :value: 2
+
+
+.. py:attribute:: VerticalLine
+   :value: 5
+
+
+
+
+
+
+.. vale on

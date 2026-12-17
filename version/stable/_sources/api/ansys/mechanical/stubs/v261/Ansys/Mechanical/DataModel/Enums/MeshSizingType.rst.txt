@@ -1,0 +1,108 @@
+.. vale off
+
+
+
+:class:`MeshSizingType`
+=======================
+
+.. py:class:: ansys.mechanical.stubs.v261.Ansys.Mechanical.DataModel.Enums.MeshSizingType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   This enumeration defines the types of mesh sizing used in Mechanical Meshing.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: MeshSizingType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Adaptive`
+            - 
+          * - :py:attr:`~Advanced`
+            - 
+          * - :py:attr:`~Coarse`
+            - 
+          * - :py:attr:`~Fine`
+            - 
+          * - :py:attr:`~Medium`
+            - 
+          * - :py:attr:`~Uniform`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: Adaptive
+   :value: 1
+
+
+.. py:attribute:: Advanced
+   :value: 6
+
+
+.. py:attribute:: Coarse
+   :value: 2
+
+
+.. py:attribute:: Fine
+   :value: 4
+
+
+.. py:attribute:: Medium
+   :value: 3
+
+
+.. py:attribute:: Uniform
+   :value: 5
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

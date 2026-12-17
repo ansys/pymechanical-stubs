@@ -1,0 +1,271 @@
+.. vale off
+
+
+
+:class:`VariableType`
+=====================
+
+.. py:class:: ansys.mechanical.stubs.v261.Ansys.Mechanical.DataModel.MechanicalEnums.Table.VariableType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   An enumeration of the different variable types supported by the tabular data
+    implementation "Ansys.ACT.Automation.Mechanical.Table.Column".
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: VariableType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Angle`
+            - 
+          * - :py:attr:`~AverageFilmTemperature`
+            - 
+          * - :py:attr:`~BulkTemperature`
+            - 
+          * - :py:attr:`~CyclicSectorNumber`
+            - 
+          * - :py:attr:`~DifferenceBetweenSurfaceAndBulkTemperature`
+            - 
+          * - :py:attr:`~Dimensionless`
+            - 
+          * - :py:attr:`~ElementNumber`
+            - 
+          * - :py:attr:`~Force`
+            - 
+          * - :py:attr:`~Frequency`
+            - 
+          * - :py:attr:`~GeometricGap`
+            - 
+          * - :py:attr:`~HarmonicBasedLoad`
+            - 
+          * - :py:attr:`~HeatFlux`
+            - 
+          * - :py:attr:`~HeatGeneration`
+            - 
+          * - :py:attr:`~HeatTransferCoefficient`
+            - 
+          * - :py:attr:`~HeatTransferRate`
+            - 
+          * - :py:attr:`~ID`
+            - 
+          * - :py:attr:`~Length`
+            - 
+          * - :py:attr:`~MultistageHarmonicIndex`
+            - 
+          * - :py:attr:`~NodeNumber`
+            - 
+          * - :py:attr:`~PhaseShift`
+            - 
+          * - :py:attr:`~Pressure`
+            - 
+          * - :py:attr:`~RotationalVelocityVectorAmplitude`
+            - 
+          * - :py:attr:`~Strain`
+            - 
+          * - :py:attr:`~StrainScalingFactor`
+            - 
+          * - :py:attr:`~Stress`
+            - 
+          * - :py:attr:`~SurfaceTemperature`
+            - 
+          * - :py:attr:`~Temperature`
+            - 
+          * - :py:attr:`~ThetaCoordinate`
+            - 
+          * - :py:attr:`~Time`
+            - 
+          * - :py:attr:`~Unknown`
+            - 
+          * - :py:attr:`~Velocity`
+            - 
+          * - :py:attr:`~XCoordinate`
+            - 
+          * - :py:attr:`~YCoordinate`
+            - 
+          * - :py:attr:`~ZCoordinate`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: Angle
+   :value: 1
+
+
+.. py:attribute:: AverageFilmTemperature
+   :value: 10
+
+
+.. py:attribute:: BulkTemperature
+   :value: 11
+
+
+.. py:attribute:: CyclicSectorNumber
+   :value: 26
+
+
+.. py:attribute:: DifferenceBetweenSurfaceAndBulkTemperature
+   :value: 13
+
+
+.. py:attribute:: Dimensionless
+   :value: 2
+
+
+.. py:attribute:: ElementNumber
+   :value: 27
+
+
+.. py:attribute:: Force
+   :value: 4
+
+
+.. py:attribute:: Frequency
+   :value: 3
+
+
+.. py:attribute:: GeometricGap
+   :value: 28
+
+
+.. py:attribute:: HarmonicBasedLoad
+   :value: 29
+
+
+.. py:attribute:: HeatFlux
+   :value: 22
+
+
+.. py:attribute:: HeatGeneration
+   :value: 23
+
+
+.. py:attribute:: HeatTransferCoefficient
+   :value: 7
+
+
+.. py:attribute:: HeatTransferRate
+   :value: 24
+
+
+.. py:attribute:: ID
+   :value: 5
+
+
+.. py:attribute:: Length
+   :value: 14
+
+
+.. py:attribute:: MultistageHarmonicIndex
+   :value: 30
+
+
+.. py:attribute:: NodeNumber
+   :value: 31
+
+
+.. py:attribute:: PhaseShift
+   :value: 32
+
+
+.. py:attribute:: Pressure
+   :value: 6
+
+
+.. py:attribute:: RotationalVelocityVectorAmplitude
+   :value: 25
+
+
+.. py:attribute:: Strain
+   :value: 20
+
+
+.. py:attribute:: StrainScalingFactor
+   :value: 21
+
+
+.. py:attribute:: Stress
+   :value: 8
+
+
+.. py:attribute:: SurfaceTemperature
+   :value: 12
+
+
+.. py:attribute:: Temperature
+   :value: 9
+
+
+.. py:attribute:: ThetaCoordinate
+   :value: 15
+
+
+.. py:attribute:: Time
+   :value: 16
+
+
+.. py:attribute:: Unknown
+   :value: 0
+
+
+.. py:attribute:: Velocity
+   :value: 33
+
+
+.. py:attribute:: XCoordinate
+   :value: 17
+
+
+.. py:attribute:: YCoordinate
+   :value: 18
+
+
+.. py:attribute:: ZCoordinate
+   :value: 19
+
+
+
+
+
+
+.. vale on

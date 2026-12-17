@@ -1,0 +1,126 @@
+.. vale off
+
+
+
+:class:`FaceType`
+=================
+
+.. py:class:: ansys.mechanical.stubs.v261.Ansys.Mechanical.DataModel.Enums.FaceType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Specifies the FaceType.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: FaceType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Concave`
+            - 
+          * - :py:attr:`~Cone`
+            - 
+          * - :py:attr:`~Convex`
+            - 
+          * - :py:attr:`~Cylinder`
+            - 
+          * - :py:attr:`~Faceted`
+            - 
+          * - :py:attr:`~Plane`
+            - 
+          * - :py:attr:`~Saddle`
+            - 
+          * - :py:attr:`~Sphere`
+            - 
+          * - :py:attr:`~Spline`
+            - 
+          * - :py:attr:`~Torus`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: Concave
+   :value: 13
+
+
+.. py:attribute:: Cone
+   :value: 4
+
+
+.. py:attribute:: Convex
+   :value: 14
+
+
+.. py:attribute:: Cylinder
+   :value: 2
+
+
+.. py:attribute:: Faceted
+   :value: 9
+
+
+.. py:attribute:: Plane
+   :value: 1
+
+
+.. py:attribute:: Saddle
+   :value: 15
+
+
+.. py:attribute:: Sphere
+   :value: 7
+
+
+.. py:attribute:: Spline
+   :value: 8
+
+
+.. py:attribute:: Torus
+   :value: 6
+
+
+
+
+
+
+.. vale on
