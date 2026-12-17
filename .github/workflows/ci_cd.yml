@@ -10,11 +10,12 @@ on:
         description: "Create stubs for the following Mechanical version:"
         type: choice
         options:
+          - '271'
           - '261'
           - '252'
           - '251'
           - '242'
-        default: '261'
+        default: '271'
       python-version:
         description: "Create stubs using the following python version:"
         type: choice
@@ -33,7 +34,7 @@ on:
 env:
   MAIN_PYTHON_VERSION: '3.12'
   DEBIAN_FRONTEND: 'noninteractive'
-  DEFAULT_MECHANICAL_VERSION: '252'
+  DEFAULT_MECHANICAL_VERSION: '271'
   PACKAGE_NAME: ansys-mechanical-stubs
   PACKAGE_NAMESPACE: ansys.mechanical.stubs
   PACKAGE_PATH: src/ansys/mechanical/stubs
@@ -58,7 +59,7 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: ansys/actions/doc-deploy-changelog@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
+      - uses: ansys/actions/doc-deploy-changelog@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           token: ${{ secrets.PYANSYS_CI_BOT_TOKEN }}
           bot-user: ${{ secrets.PYANSYS_CI_BOT_USERNAME }}
@@ -69,7 +70,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "PyAnsys code style checks"
-        uses: ansys/actions/code-style@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
+        uses: ansys/actions/code-style@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           python-version: ${{ env.MAIN_PYTHON_VERSION }}
 
@@ -78,7 +79,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "PyAnsys documentation style checks"
-        uses: ansys/actions/doc-style@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
+        uses: ansys/actions/doc-style@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           vale-config: doc/.vale.ini
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -143,8 +144,8 @@ jobs:
       - id: set-matrix
         run: |
           # Run all stable mechanical versions release tags
-          # For pull requests and merges use latest stable versions (242-261)
-          # Documentation is only generated for 242-261
+          # For pull requests and merges use latest stable versions (242-271)
+          # Documentation is only generated for 242-271
           if ${{ github.event_name == 'workflow_dispatch' }}; then
             echo "stubs_matrix<<DELIMITER" >> ${GITHUB_OUTPUT}
             echo "{\"mechanical\":[{\"image\":\"${{ needs.set-mechanical-versions.outputs.image }}\",\"version\":\"${{ needs.set-mechanical-versions.outputs.version }}\"}],\"python-version\":${{ needs.set-mechanical-versions.outputs.stubs-python-version }}}" >> ${GITHUB_OUTPUT}
@@ -152,10 +153,10 @@ jobs:
             echo "doc_build_matrix={\"mechanical-revn\":[${{ needs.set-mechanical-versions.outputs.version }}],\"python-version\":[${{ env.MAIN_PYTHON_VERSION }}]}" >> $GITHUB_OUTPUT
           else
             echo "stubs_matrix<<DELIMITER" >> ${GITHUB_OUTPUT}
-            echo "{\"mechanical\":[{\"image\":\"24.2.0\",\"version\":\"242\"},{\"image\":\"25.1.0\",\"version\":\"251\"},{\"image\":\"25.2.0\",\"version\":\"252\"},{\"image\":\"26.1.0\",\"version\":\"261\"}],\"python-version\":${{ needs.set-mechanical-versions.outputs.stubs-python-version }}}" >> ${GITHUB_OUTPUT}
+            echo "{\"mechanical\":[{\"image\":\"24.2.0\",\"version\":\"242\"},{\"image\":\"25.1.0\",\"version\":\"251\"},{\"image\":\"25.2.0\",\"version\":\"252\"},{\"image\":\"26.1.0\",\"version\":\"261\"},{\"image\":\"27.1.0\",\"version\":\"271\"}],\"python-version\":${{ needs.set-mechanical-versions.outputs.stubs-python-version }}}" >> ${GITHUB_OUTPUT}
             echo "DELIMITER" >> ${GITHUB_OUTPUT}
 
-            echo "doc_build_matrix={\"mechanical-revn\":['242', '251', '252', '261'],\"python-version\":[${{ env.MAIN_PYTHON_VERSION }}]}" >> $GITHUB_OUTPUT
+            echo "doc_build_matrix={\"mechanical-revn\":['242','251', '252', '261', '271'],\"python-version\":[${{ env.MAIN_PYTHON_VERSION }}]}" >> $GITHUB_OUTPUT
           fi
 
           echo "test_matrix={\"os\":['ubuntu-latest', 'windows-latest'],\"python-version\":${{ needs.set-mechanical-versions.outputs.python-version }}}" >> $GITHUB_OUTPUT
@@ -340,7 +341,7 @@ jobs:
         python-version: ${{ env.MAIN_PYTHON_VERSION }}
 
     - name: "Build a wheelhouse of the Python library"
-      uses: ansys/actions/build-wheelhouse@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
+      uses: ansys/actions/build-wheelhouse@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
       with:
         library-name: ${{ env.PACKAGE_NAME }}
         operating-system: ${{ matrix.os }}
@@ -356,7 +357,7 @@ jobs:
       uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
     - name: "Set up Python"
-      uses: ansys/actions/_setup-python@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
+      uses: ansys/actions/_setup-python@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
       with:
         python-version: ${{ env.MAIN_PYTHON_VERSION }}
         use-cache: false
@@ -408,13 +409,22 @@ jobs:
         python-version: ${{ env.MAIN_PYTHON_VERSION }}
         mechanical-revn: "v261"
 
+    - name: "Download v271 stubs"
+      if: github.event_name != 'workflow_dispatch'
+      uses: ./.github/workflows/setup-stubs/
+      with:
+        folder-pattern: "v271-${{ env.MAIN_PYTHON_VERSION }}"
+        package-path: "${{ env.PACKAGE_PATH }}"
+        python-version: ${{ env.MAIN_PYTHON_VERSION }}
+        mechanical-revn: "v271"
+
     - name: "Stage generated stubs for packaging"
       run: |
         git add ${{ env.PACKAGE_PATH }}
         git status --short ${{ env.PACKAGE_PATH }}
 
     - name: Build library source and wheel artifacts
-      uses: ansys/actions/build-library@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
+      uses: ansys/actions/build-library@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
       with:
         library-name: ${{ env.PACKAGE_NAME }}
         python-version: ${{ env.MAIN_PYTHON_VERSION }}
@@ -773,7 +783,7 @@ jobs:
     needs: [clean-docs]
     if: github.event_name == 'pull_request' && always() && (needs.clean-docs.result == 'success' || needs.clean-docs.result == 'skipped')
     steps:
-      - uses: ansys/actions/doc-deploy-pr@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
+      - uses: ansys/actions/doc-deploy-pr@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           cname: ${{ env.DOCUMENTATION_CNAME }}
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -814,7 +824,7 @@ jobs:
           skip-existing: false
 
       - name: "Release to GitHub"
-        uses: ansys/actions/release-github@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
+        uses: ansys/actions/release-github@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           library-name: ${{ env.PACKAGE_NAME }}
           token: ${{ secrets.GITHUB_TOKEN }}
