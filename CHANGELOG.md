@@ -6,6 +6,39 @@ This project uses [towncrier](https://towncrier.readthedocs.io/) and the changes
 
 <!-- towncrier release notes start -->
 
+## [0.1.16](https://github.com/ansys/pymechanical-stubs/releases/tag/v0.1.16) - December 17, 2026
+
+
+### Added
+
+- Add 271 stubs [#312](https://github.com/ansys/pymechanical-stubs/pull/312)
+
+
+### Maintenance
+
+- Update flit-core requirement from <4,>=3.2 to >=3.2,<5 [#267](https://github.com/ansys/pymechanical-stubs/pull/267)
+- Bump actions/setup-python from 5.0.0 to 7.0.0 [#269](https://github.com/ansys/pymechanical-stubs/pull/269)
+- Pre-commit automatic update [#271](https://github.com/ansys/pymechanical-stubs/pull/271), [#279](https://github.com/ansys/pymechanical-stubs/pull/279), [#286](https://github.com/ansys/pymechanical-stubs/pull/286), [#289](https://github.com/ansys/pymechanical-stubs/pull/289), [#292](https://github.com/ansys/pymechanical-stubs/pull/292), [#294](https://github.com/ansys/pymechanical-stubs/pull/294), [#297](https://github.com/ansys/pymechanical-stubs/pull/297), [#298](https://github.com/ansys/pymechanical-stubs/pull/298), [#301](https://github.com/ansys/pymechanical-stubs/pull/301), [#303](https://github.com/ansys/pymechanical-stubs/pull/303), [#307](https://github.com/ansys/pymechanical-stubs/pull/307)
+- Update CHANGELOG for v0.1.15 [#272](https://github.com/ansys/pymechanical-stubs/pull/272)
+- Bump ansys/actions/doc-style from 10.3.6 to 11.0.1 [#273](https://github.com/ansys/pymechanical-stubs/pull/273)
+- Bump ansys/actions/build-library from 10.3.6 to 11.0.1 [#274](https://github.com/ansys/pymechanical-stubs/pull/274)
+- Bump ansys/actions/doc-deploy-pr from 10.3.6 to 11.0.1 [#275](https://github.com/ansys/pymechanical-stubs/pull/275)
+- Bump ansys/actions/doc-deploy-changelog from 10.3.6 to 11.0.1 [#276](https://github.com/ansys/pymechanical-stubs/pull/276)
+- Bump ansys/actions/build-wheelhouse from 10.3.6 to 11.0.1 [#277](https://github.com/ansys/pymechanical-stubs/pull/277)
+- Group ansys/actions version bumps into a single Dependabot PR [#278](https://github.com/ansys/pymechanical-stubs/pull/278)
+- Bump the doc group with 2 updates [#280](https://github.com/ansys/pymechanical-stubs/pull/280)
+- Bump the actions group with 5 updates [#281](https://github.com/ansys/pymechanical-stubs/pull/281)
+- Bump ansys/actions/doc-changelog from 10.3.6 to 11.0.3 [#282](https://github.com/ansys/pymechanical-stubs/pull/282)
+- Bump the actions group across 1 directory with 3 updates [#288](https://github.com/ansys/pymechanical-stubs/pull/288)
+- Bump ansys-tools-common from 0.5.2 to 0.5.3 in the doc group [#290](https://github.com/ansys/pymechanical-stubs/pull/290)
+- Bump the actions group with 9 updates [#291](https://github.com/ansys/pymechanical-stubs/pull/291), [#293](https://github.com/ansys/pymechanical-stubs/pull/293), [#305](https://github.com/ansys/pymechanical-stubs/pull/305), [#306](https://github.com/ansys/pymechanical-stubs/pull/306), [#309](https://github.com/ansys/pymechanical-stubs/pull/309), [#310](https://github.com/ansys/pymechanical-stubs/pull/310)
+- Bump numpydoc from 1.10.0 to 1.11.0 in the doc group [#295](https://github.com/ansys/pymechanical-stubs/pull/295)
+- Bump pyright from 1.1.411 to 1.1.414 [#296](https://github.com/ansys/pymechanical-stubs/pull/296)
+- Bump sphinxcontrib-httpdomain from 2.0.0 to 2.2.1 in the doc group across 1 directory [#299](https://github.com/ansys/pymechanical-stubs/pull/299)
+- Bump the actions group with 2 updates [#300](https://github.com/ansys/pymechanical-stubs/pull/300), [#302](https://github.com/ansys/pymechanical-stubs/pull/302)
+- Bump pytest from 9.1.1 to 9.2.0 in the tests group [#304](https://github.com/ansys/pymechanical-stubs/pull/304)
+- Bump ansys-tools-common from 0.5.3 to 0.5.4 in the doc group across 1 directory [#308](https://github.com/ansys/pymechanical-stubs/pull/308)
+
 ## [0.1.15](https://github.com/ansys/pymechanical-stubs/releases/tag/v0.1.15) - August 18, 2026
 
 
