@@ -1,0 +1,102 @@
+.. vale off
+
+
+
+:class:`EdgeBiasingType`
+========================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.MeshWorkflow.EdgeBiasingType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   This enum specifies the MultiZone Edge Biasing type to apply.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: EdgeBiasingType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~EndToStart`
+            - 
+          * - :py:attr:`~InwardGrowth`
+            - 
+          * - :py:attr:`~OutwardGrowth`
+            - 
+          * - :py:attr:`~StartToEnd`
+            - 
+          * - :py:attr:`~Uniform`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: EndToStart
+   :value: 5
+
+
+.. py:attribute:: InwardGrowth
+   :value: 2
+
+
+.. py:attribute:: OutwardGrowth
+   :value: 3
+
+
+.. py:attribute:: StartToEnd
+   :value: 4
+
+
+.. py:attribute:: Uniform
+   :value: 1
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

@@ -1,0 +1,105 @@
+.. vale off
+
+
+
+:class:`ExtrudeResult`
+======================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.GeometryEngine.ExtrudeResult(startEntity: Ansys.ACT.Interfaces.Geometry.IGeoEntity, endEntity: Ansys.ACT.Interfaces.Geometry.IGeoEntity, extrudedEntity: Ansys.ACT.Interfaces.Geometry.IGeoEntity)
+
+   Bases: :py:obj:`object`
+
+
+
+.. py:currentmodule:: ExtrudeResult
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~EndEntity`
+            - EndEntity property.
+          * - :py:attr:`~Equals`
+            - Equals method.
+          * - :py:attr:`~ExtrudedEntity`
+            - ExtrudedEntity property.
+          * - :py:attr:`~GetHashCode`
+            - GetHashCode method.
+          * - :py:attr:`~StartEntity`
+            - StartEntity property.
+          * - :py:attr:`~ToString`
+            - ToString method.
+
+
+
+
+
+
+
+
+
+
+
+
+Method detail
+-------------
+.. py:method:: EndEntity(newvalue: Optional[Ansys.ACT.Interfaces.Geometry.IGeoEntity]) -> None
+
+   
+   EndEntity property.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Equals(obj: Any) -> bool
+
+   
+   Equals method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: ExtrudedEntity(newvalue: Optional[Ansys.ACT.Interfaces.Geometry.IGeoEntity]) -> None
+
+   
+   ExtrudedEntity property.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: GetHashCode() -> int
+
+   
+   GetHashCode method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: StartEntity(newvalue: Optional[Ansys.ACT.Interfaces.Geometry.IGeoEntity]) -> None
+
+   
+   StartEntity property.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: ToString() -> str
+
+   
+   ToString method.
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+.. vale on

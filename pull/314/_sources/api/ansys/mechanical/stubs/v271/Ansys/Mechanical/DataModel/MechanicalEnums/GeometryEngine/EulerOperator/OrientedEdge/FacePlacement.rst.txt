@@ -1,0 +1,84 @@
+.. vale off
+
+
+
+:class:`FacePlacement`
+======================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.GeometryEngine.EulerOperator.OrientedEdge.FacePlacement(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Defines on which side the face is present when oriented along the edge with "up" as the same direction as the intended face normal.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: FacePlacement
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Left`
+            - 
+          * - :py:attr:`~Right`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: Left
+   :value: 1
+
+
+.. py:attribute:: Right
+   :value: 2
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

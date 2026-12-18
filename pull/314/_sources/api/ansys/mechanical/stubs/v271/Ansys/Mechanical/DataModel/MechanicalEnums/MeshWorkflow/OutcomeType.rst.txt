@@ -1,0 +1,438 @@
+.. vale off
+
+
+
+:class:`OutcomeType`
+====================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.MeshWorkflow.OutcomeType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   This enum is referenced in the “Outcome” tree node and reflects the type of outcome being configured. Based on the type of an outcome different rules are applied which define the applicable list of outcome data to be used.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: OutcomeType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~AdvancedTessellationDiagnostics`
+            - 
+          * - :py:attr:`~AdvancedTopologyDiagnostics`
+            - 
+          * - :py:attr:`~CSVProcessingInfo`
+            - 
+          * - :py:attr:`~Checkpoint`
+            - 
+          * - :py:attr:`~Custom`
+            - 
+          * - :py:attr:`~CyclicRegionDiagnostics`
+            - 
+          * - :py:attr:`~DomainStatistics`
+            - 
+          * - :py:attr:`~EdgeZoneScope`
+            - 
+          * - :py:attr:`~EnclosureExternalScope`
+            - 
+          * - :py:attr:`~EnclosureInternalScope`
+            - 
+          * - :py:attr:`~EnclosureScope`
+            - 
+          * - :py:attr:`~EvaluatedInputScope`
+            - 
+          * - :py:attr:`~ExtrusionEndScope`
+            - 
+          * - :py:attr:`~ExtrusionStartScope`
+            - 
+          * - :py:attr:`~FaceZoneScope`
+            - 
+          * - :py:attr:`~FailedTopology`
+            - 
+          * - :py:attr:`~FailureInfo`
+            - 
+          * - :py:attr:`~InternalVolumeZoneScope`
+            - 
+          * - :py:attr:`~MergeNodes`
+            - 
+          * - :py:attr:`~MeshStatistics`
+            - 
+          * - :py:attr:`~MultiZoneSurfaceMesherDiagnostics`
+            - 
+          * - :py:attr:`~MultiZoneVolumeMesherDiagnostics`
+            - 
+          * - :py:attr:`~NewTopology`
+            - 
+          * - :py:attr:`~NonStackableBodies`
+            - 
+          * - :py:attr:`~NonStackableEdges`
+            - 
+          * - :py:attr:`~NonStackableFaces`
+            - 
+          * - :py:attr:`~Performance`
+            - 
+          * - :py:attr:`~PreviewCyclicRegion`
+            - 
+          * - :py:attr:`~PreviewMorph`
+            - 
+          * - :py:attr:`~PreviewResolveSurfaceOverlaps`
+            - 
+          * - :py:attr:`~PreviewSplitVolumes`
+            - 
+          * - :py:attr:`~PreviewSurfaceMesher`
+            - 
+          * - :py:attr:`~PythonTraceback`
+            - 
+          * - :py:attr:`~QualityMetrics`
+            - 
+          * - :py:attr:`~Recording`
+            - 
+          * - :py:attr:`~Scope`
+            - 
+          * - :py:attr:`~SizeFieldName`
+            - 
+          * - :py:attr:`~SolderBallBottomPad`
+            - 
+          * - :py:attr:`~SolderBallTopPad`
+            - 
+          * - :py:attr:`~StackerBaseEdge`
+            - 
+          * - :py:attr:`~StackerBaseFace`
+            - 
+          * - :py:attr:`~StackerDiagnostics`
+            - 
+          * - :py:attr:`~StackerSeedFace`
+            - 
+          * - :py:attr:`~SurfaceDiagnostics`
+            - 
+          * - :py:attr:`~TopologyCountChange`
+            - 
+          * - :py:attr:`~TopologyDiagnostics`
+            - 
+          * - :py:attr:`~TubeSplittingCaps`
+            - 
+          * - :py:attr:`~TubeSplittingFaces`
+            - 
+          * - :py:attr:`~TubeSplittingVolumes`
+            - 
+          * - :py:attr:`~Undefined`
+            - 
+          * - :py:attr:`~ValidateMeshAspectRatioWarning`
+            - 
+          * - :py:attr:`~ValidateMeshElementQualityWarning`
+            - 
+          * - :py:attr:`~ValidateMeshError`
+            - 
+          * - :py:attr:`~ValidateMeshJacobianRatioCornerNodesWarning`
+            - 
+          * - :py:attr:`~ValidateMeshJacobianRatioGaussPointsWarning`
+            - 
+          * - :py:attr:`~ValidateMeshJacobianRatioMAPDLWarning`
+            - 
+          * - :py:attr:`~ValidateMeshSkewnessWarning`
+            - 
+          * - :py:attr:`~ValidateMeshTetCollapseWarning`
+            - 
+          * - :py:attr:`~ValidateMeshWarning`
+            - 
+          * - :py:attr:`~ValidateMeshWarpingAngleWarning`
+            - 
+          * - :py:attr:`~VolumeZoneScope`
+            - 
+          * - :py:attr:`~WarningInfo`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: AdvancedTessellationDiagnostics
+   :value: 10
+
+
+.. py:attribute:: AdvancedTopologyDiagnostics
+   :value: 37
+
+
+.. py:attribute:: CSVProcessingInfo
+   :value: 30
+
+
+.. py:attribute:: Checkpoint
+   :value: 3
+
+
+.. py:attribute:: Custom
+   :value: 1
+
+
+.. py:attribute:: CyclicRegionDiagnostics
+   :value: 11
+
+
+.. py:attribute:: DomainStatistics
+   :value: 61
+
+
+.. py:attribute:: EdgeZoneScope
+   :value: 19
+
+
+.. py:attribute:: EnclosureExternalScope
+   :value: 15
+
+
+.. py:attribute:: EnclosureInternalScope
+   :value: 14
+
+
+.. py:attribute:: EnclosureScope
+   :value: 13
+
+
+.. py:attribute:: EvaluatedInputScope
+   :value: 62
+
+
+.. py:attribute:: ExtrusionEndScope
+   :value: 17
+
+
+.. py:attribute:: ExtrusionStartScope
+   :value: 16
+
+
+.. py:attribute:: FaceZoneScope
+   :value: 20
+
+
+.. py:attribute:: FailedTopology
+   :value: 39
+
+
+.. py:attribute:: FailureInfo
+   :value: 12
+
+
+.. py:attribute:: InternalVolumeZoneScope
+   :value: 22
+
+
+.. py:attribute:: MergeNodes
+   :value: 31
+
+
+.. py:attribute:: MeshStatistics
+   :value: 60
+
+
+.. py:attribute:: MultiZoneSurfaceMesherDiagnostics
+   :value: 48
+
+
+.. py:attribute:: MultiZoneVolumeMesherDiagnostics
+   :value: 47
+
+
+.. py:attribute:: NewTopology
+   :value: 38
+
+
+.. py:attribute:: NonStackableBodies
+   :value: 26
+
+
+.. py:attribute:: NonStackableEdges
+   :value: 28
+
+
+.. py:attribute:: NonStackableFaces
+   :value: 27
+
+
+.. py:attribute:: Performance
+   :value: 2
+
+
+.. py:attribute:: PreviewCyclicRegion
+   :value: 44
+
+
+.. py:attribute:: PreviewMorph
+   :value: 40
+
+
+.. py:attribute:: PreviewResolveSurfaceOverlaps
+   :value: 42
+
+
+.. py:attribute:: PreviewSplitVolumes
+   :value: 43
+
+
+.. py:attribute:: PreviewSurfaceMesher
+   :value: 41
+
+
+.. py:attribute:: PythonTraceback
+   :value: 18
+
+
+.. py:attribute:: QualityMetrics
+   :value: 7
+
+
+.. py:attribute:: Recording
+   :value: 6
+
+
+.. py:attribute:: Scope
+   :value: 4
+
+
+.. py:attribute:: SizeFieldName
+   :value: 5
+
+
+.. py:attribute:: SolderBallBottomPad
+   :value: 46
+
+
+.. py:attribute:: SolderBallTopPad
+   :value: 45
+
+
+.. py:attribute:: StackerBaseEdge
+   :value: 24
+
+
+.. py:attribute:: StackerBaseFace
+   :value: 23
+
+
+.. py:attribute:: StackerDiagnostics
+   :value: 32
+
+
+.. py:attribute:: StackerSeedFace
+   :value: 25
+
+
+.. py:attribute:: SurfaceDiagnostics
+   :value: 8
+
+
+.. py:attribute:: TopologyCountChange
+   :value: 36
+
+
+.. py:attribute:: TopologyDiagnostics
+   :value: 9
+
+
+.. py:attribute:: TubeSplittingCaps
+   :value: 35
+
+
+.. py:attribute:: TubeSplittingFaces
+   :value: 33
+
+
+.. py:attribute:: TubeSplittingVolumes
+   :value: 34
+
+
+.. py:attribute:: Undefined
+   :value: 0
+
+
+.. py:attribute:: ValidateMeshAspectRatioWarning
+   :value: 53
+
+
+.. py:attribute:: ValidateMeshElementQualityWarning
+   :value: 52
+
+
+.. py:attribute:: ValidateMeshError
+   :value: 49
+
+
+.. py:attribute:: ValidateMeshJacobianRatioCornerNodesWarning
+   :value: 55
+
+
+.. py:attribute:: ValidateMeshJacobianRatioGaussPointsWarning
+   :value: 56
+
+
+.. py:attribute:: ValidateMeshJacobianRatioMAPDLWarning
+   :value: 54
+
+
+.. py:attribute:: ValidateMeshSkewnessWarning
+   :value: 51
+
+
+.. py:attribute:: ValidateMeshTetCollapseWarning
+   :value: 57
+
+
+.. py:attribute:: ValidateMeshWarning
+   :value: 50
+
+
+.. py:attribute:: ValidateMeshWarpingAngleWarning
+   :value: 58
+
+
+.. py:attribute:: VolumeZoneScope
+   :value: 21
+
+
+.. py:attribute:: WarningInfo
+   :value: 29
+
+
+
+
+
+
+.. vale on

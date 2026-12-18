@@ -1,0 +1,90 @@
+.. vale off
+
+
+
+:class:`ValidateMeshType`
+=========================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.MeshWorkflow.ValidateMeshType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Specifies the geometry type that is checked for quality metrics.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: ValidateMeshType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Solid`
+            - 
+          * - :py:attr:`~SolidSurface`
+            - 
+          * - :py:attr:`~Surface`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: Solid
+   :value: 2
+
+
+.. py:attribute:: SolidSurface
+   :value: 3
+
+
+.. py:attribute:: Surface
+   :value: 1
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

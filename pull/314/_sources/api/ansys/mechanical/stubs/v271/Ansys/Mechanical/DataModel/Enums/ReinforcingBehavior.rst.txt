@@ -1,0 +1,90 @@
+.. vale off
+
+
+
+:class:`ReinforcingBehavior`
+============================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.ReinforcingBehavior(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Specifies the ReinforcingBehavior.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: ReinforcingBehavior
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~CompressionOnly`
+            - 
+          * - :py:attr:`~TensionAndCompression`
+            - 
+          * - :py:attr:`~TensionOnly`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: CompressionOnly
+   :value: 1
+
+
+.. py:attribute:: TensionAndCompression
+   :value: 2
+
+
+.. py:attribute:: TensionOnly
+   :value: 3
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

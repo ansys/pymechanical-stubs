@@ -1,0 +1,92 @@
+.. vale off
+
+
+
+:class:`GlobalObjectStatus`
+===========================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.GlobalObjectStatus(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Global objects have three forms of global association: ObjectActive, ObjectInactive, and ObjectNotApplicable.  
+           ObjectActive and ObjectInactive are applied in situations where the use is relevant, like applying a Joint or Contact to a Static Structural Analysis.  
+           ObjectNotApplicable is applied in situations where the use is not relevant, such as trying to use a Bolt Pretension in a Thermal Analysis.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: GlobalObjectStatus
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~ObjectActive`
+            - 
+          * - :py:attr:`~ObjectInactive`
+            - 
+          * - :py:attr:`~ObjectNotApplicable`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: ObjectActive
+   :value: 1
+
+
+.. py:attribute:: ObjectInactive
+   :value: 2
+
+
+.. py:attribute:: ObjectNotApplicable
+   :value: 3
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

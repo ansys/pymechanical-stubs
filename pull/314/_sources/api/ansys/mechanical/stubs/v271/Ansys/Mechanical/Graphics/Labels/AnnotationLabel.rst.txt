@@ -1,0 +1,228 @@
+.. vale off
+
+
+
+:class:`AnnotationLabel`
+========================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.Graphics.Labels.AnnotationLabel
+
+   Bases: :py:obj:`object`
+
+
+   
+   A class of labels that allows you to place a generic note at a specific location.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: AnnotationLabel
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~AssociatedObject`
+            - AssociatedObject property.
+          * - :py:attr:`~Color`
+            - Color property.
+          * - :py:attr:`~Note`
+            - Note property.
+          * - :py:attr:`~Position`
+            - Gets or sets the 3D position of the label.
+          * - :py:attr:`~ShowAlways`
+            - Gets or sets whether the label will always be shown in the graphics window, independent of the active object. The default value is False.
+          * - :py:attr:`~UserLabelPosition`
+            - UserLabelPosition property.
+
+
+
+
+
+
+
+Property detail
+---------------
+.. py:property:: AssociatedObject
+   :type: Optional[Ansys.Mechanical.DataModel.Interfaces.IDataModelObject]
+
+
+   
+   AssociatedObject property.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: Color
+   :type: Optional[Ansys.ACT.Common.Graphics.Color]
+
+
+   
+   Color property.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: Note
+   :type: Optional[str]
+
+
+   
+   Note property.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: Position
+   :type: Optional[Ansys.Mechanical.Graphics.Point]
+
+
+   
+   Gets or sets the 3D position of the label.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: ShowAlways
+   :type: Optional[bool]
+
+
+   
+   Gets or sets whether the label will always be shown in the graphics window, independent of the active object. The default value is False.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: UserLabelPosition
+   :type: Optional[float]
+
+
+   
+   UserLabelPosition property.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+
+
+
+.. vale on

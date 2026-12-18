@@ -1,0 +1,84 @@
+.. vale off
+
+
+
+:class:`AMInterpassCoolingMethod`
+=================================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.AMInterpassCoolingMethod(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Specifies how the dwell time between layers is determined.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: AMInterpassCoolingMethod
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~TemperatureBased`
+            - 
+          * - :py:attr:`~TimeBased`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: TemperatureBased
+   :value: 2
+
+
+.. py:attribute:: TimeBased
+   :value: 1
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

@@ -1,0 +1,642 @@
+.. vale off
+
+
+
+:class:`OperationType`
+======================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.MeshWorkflow.OperationType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   This enum is referenced in the “Step” tree node and reflects the type of operation being configured. Based on the type of an operation different rules are applied which define the applicable list of controls and outcomes which can be added.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: OperationType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~AddLabels`
+            - 
+          * - :py:attr:`~AddPrescribedPoints`
+            - 
+          * - :py:attr:`~AutoBlock`
+            - 
+          * - :py:attr:`~AutoQuadConvertToAllQuad`
+            - 
+          * - :py:attr:`~AutoQuadDefeature`
+            - 
+          * - :py:attr:`~AutoQuadMesher`
+            - 
+          * - :py:attr:`~AutoQuadRepair`
+            - 
+          * - :py:attr:`~AutoQuadTreatHolesAndFeatures`
+            - 
+          * - :py:attr:`~AutoRepairTopology`
+            - 
+          * - :py:attr:`~Checkpoint`
+            - 
+          * - :py:attr:`~Connect`
+            - 
+          * - :py:attr:`~CreateEdgeMesh`
+            - 
+          * - :py:attr:`~CreateEnclosure`
+            - 
+          * - :py:attr:`~CreateSolderBall`
+            - 
+          * - :py:attr:`~CreateSurfaceMesh`
+            - 
+          * - :py:attr:`~CreateTopology`
+            - 
+          * - :py:attr:`~CreateVolumeMesh`
+            - 
+          * - :py:attr:`~CreateVolumetricSizeField`
+            - 
+          * - :py:attr:`~CreateWelds`
+            - 
+          * - :py:attr:`~CreateZones`
+            - 
+          * - :py:attr:`~Custom`
+            - 
+          * - :py:attr:`~DecomposeTopology`
+            - 
+          * - :py:attr:`~Delete`
+            - 
+          * - :py:attr:`~DeleteTopology`
+            - 
+          * - :py:attr:`~DetectContactPairs`
+            - 
+          * - :py:attr:`~DetectFillets`
+            - 
+          * - :py:attr:`~DetectHoles`
+            - 
+          * - :py:attr:`~DetectModelComponents`
+            - 
+          * - :py:attr:`~DetectStackableBodies`
+            - 
+          * - :py:attr:`~EditMesh`
+            - 
+          * - :py:attr:`~ExportMesh`
+            - 
+          * - :py:attr:`~ExtractVolumes`
+            - 
+          * - :py:attr:`~Extrude`
+            - 
+          * - :py:attr:`~FillHoles`
+            - 
+          * - :py:attr:`~Fuse`
+            - 
+          * - :py:attr:`~GenerateGrains`
+            - 
+          * - :py:attr:`~GenerateImages`
+            - 
+          * - :py:attr:`~IGAConvertToSpline`
+            - 
+          * - :py:attr:`~IGAExportSolverFile`
+            - 
+          * - :py:attr:`~ImportCAD`
+            - 
+          * - :py:attr:`~ImportMesh`
+            - 
+          * - :py:attr:`~ImproveSurfaceMesh`
+            - 
+          * - :py:attr:`~ImproveVolumeMesh`
+            - 
+          * - :py:attr:`~Interactive`
+            - 
+          * - :py:attr:`~LoadRecording`
+            - 
+          * - :py:attr:`~ManageZoneProperties`
+            - 
+          * - :py:attr:`~Match`
+            - 
+          * - :py:attr:`~MergeEdges`
+            - 
+          * - :py:attr:`~MergeFaces`
+            - 
+          * - :py:attr:`~MergeNodes`
+            - 
+          * - :py:attr:`~MergeOverlappingFaces`
+            - 
+          * - :py:attr:`~MergeParts`
+            - 
+          * - :py:attr:`~MergeVolumes`
+            - 
+          * - :py:attr:`~ModelDiagnostics`
+            - 
+          * - :py:attr:`~ModifySurfaceOrientations`
+            - 
+          * - :py:attr:`~ModifyZones`
+            - 
+          * - :py:attr:`~Morph`
+            - 
+          * - :py:attr:`~MorphPlayback`
+            - 
+          * - :py:attr:`~MultiZoneSurfaceMesher`
+            - 
+          * - :py:attr:`~MultiZoneVolumeMesher`
+            - 
+          * - :py:attr:`~PatchHoles`
+            - 
+          * - :py:attr:`~Python`
+            - 
+          * - :py:attr:`~RemoveLabels`
+            - 
+          * - :py:attr:`~RepairTopology`
+            - 
+          * - :py:attr:`~ReplicateMesh`
+            - 
+          * - :py:attr:`~Revolve`
+            - 
+          * - :py:attr:`~SALEGenerateMesh`
+            - 
+          * - :py:attr:`~SaveRecording`
+            - 
+          * - :py:attr:`~SaveVolumetricSizeField`
+            - 
+          * - :py:attr:`~SetupEnvironment`
+            - 
+          * - :py:attr:`~SlicerCheckSlicedLayers`
+            - 
+          * - :py:attr:`~SlicerCreateMeshLayers`
+            - 
+          * - :py:attr:`~SlicerDeleteTrappedSlices`
+            - 
+          * - :py:attr:`~SlicerImproveSlicedPart`
+            - 
+          * - :py:attr:`~SlicerPostSlicePart`
+            - 
+          * - :py:attr:`~SolidIGACreateSplines`
+            - 
+          * - :py:attr:`~SolidIGACreateTetMesh`
+            - 
+          * - :py:attr:`~SolidIGACreateTriMesh`
+            - 
+          * - :py:attr:`~SolidIGAImportGeometry`
+            - 
+          * - :py:attr:`~SolidIGAImportSolverFile`
+            - 
+          * - :py:attr:`~SolidIGAMapToPhysicalSpace`
+            - 
+          * - :py:attr:`~SolidIGARefineTetMesh`
+            - 
+          * - :py:attr:`~SplitEdges`
+            - 
+          * - :py:attr:`~SplitFaces`
+            - 
+          * - :py:attr:`~SplitVolumes`
+            - 
+          * - :py:attr:`~StackerDiagnostics`
+            - 
+          * - :py:attr:`~StackerFlattenVolume`
+            - 
+          * - :py:attr:`~StackerMeshVolume`
+            - 
+          * - :py:attr:`~TopologyMergeVolumes`
+            - 
+          * - :py:attr:`~Transform`
+            - 
+          * - :py:attr:`~Undefined`
+            - 
+          * - :py:attr:`~ValidateMesh`
+            - 
+          * - :py:attr:`~Verticalize`
+            - 
+          * - :py:attr:`~VolumeMeshToolAutoNodeMove`
+            - 
+          * - :py:attr:`~VolumeMeshToolImproveTetrahedrons`
+            - 
+          * - :py:attr:`~Wrap`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: AddLabels
+   :value: 58
+
+
+.. py:attribute:: AddPrescribedPoints
+   :value: 37
+
+
+.. py:attribute:: AutoBlock
+   :value: 77
+
+
+.. py:attribute:: AutoQuadConvertToAllQuad
+   :value: 65
+
+
+.. py:attribute:: AutoQuadDefeature
+   :value: 63
+
+
+.. py:attribute:: AutoQuadMesher
+   :value: 64
+
+
+.. py:attribute:: AutoQuadRepair
+   :value: 62
+
+
+.. py:attribute:: AutoQuadTreatHolesAndFeatures
+   :value: 61
+
+
+.. py:attribute:: AutoRepairTopology
+   :value: 53
+
+
+.. py:attribute:: Checkpoint
+   :value: 2
+
+
+.. py:attribute:: Connect
+   :value: 46
+
+
+.. py:attribute:: CreateEdgeMesh
+   :value: 28
+
+
+.. py:attribute:: CreateEnclosure
+   :value: 7
+
+
+.. py:attribute:: CreateSolderBall
+   :value: 75
+
+
+.. py:attribute:: CreateSurfaceMesh
+   :value: 29
+
+
+.. py:attribute:: CreateTopology
+   :value: 9
+
+
+.. py:attribute:: CreateVolumeMesh
+   :value: 31
+
+
+.. py:attribute:: CreateVolumetricSizeField
+   :value: 11
+
+
+.. py:attribute:: CreateWelds
+   :value: 87
+
+
+.. py:attribute:: CreateZones
+   :value: 18
+
+
+.. py:attribute:: Custom
+   :value: 1
+
+
+.. py:attribute:: DecomposeTopology
+   :value: 60
+
+
+.. py:attribute:: Delete
+   :value: 6
+
+
+.. py:attribute:: DeleteTopology
+   :value: 10
+
+
+.. py:attribute:: DetectContactPairs
+   :value: 47
+
+
+.. py:attribute:: DetectFillets
+   :value: 85
+
+
+.. py:attribute:: DetectHoles
+   :value: 54
+
+
+.. py:attribute:: DetectModelComponents
+   :value: 86
+
+
+.. py:attribute:: DetectStackableBodies
+   :value: 42
+
+
+.. py:attribute:: EditMesh
+   :value: 76
+
+
+.. py:attribute:: ExportMesh
+   :value: 5
+
+
+.. py:attribute:: ExtractVolumes
+   :value: 30
+
+
+.. py:attribute:: Extrude
+   :value: 13
+
+
+.. py:attribute:: FillHoles
+   :value: 15
+
+
+.. py:attribute:: Fuse
+   :value: 48
+
+
+.. py:attribute:: GenerateGrains
+   :value: 21
+
+
+.. py:attribute:: GenerateImages
+   :value: 88
+
+
+.. py:attribute:: IGAConvertToSpline
+   :value: 66
+
+
+.. py:attribute:: IGAExportSolverFile
+   :value: 67
+
+
+.. py:attribute:: ImportCAD
+   :value: 45
+
+
+.. py:attribute:: ImportMesh
+   :value: 4
+
+
+.. py:attribute:: ImproveSurfaceMesh
+   :value: 34
+
+
+.. py:attribute:: ImproveVolumeMesh
+   :value: 35
+
+
+.. py:attribute:: Interactive
+   :value: 50
+
+
+.. py:attribute:: LoadRecording
+   :value: 25
+
+
+.. py:attribute:: ManageZoneProperties
+   :value: 8
+
+
+.. py:attribute:: Match
+   :value: 24
+
+
+.. py:attribute:: MergeEdges
+   :value: 91
+
+
+.. py:attribute:: MergeFaces
+   :value: 94
+
+
+.. py:attribute:: MergeNodes
+   :value: 55
+
+
+.. py:attribute:: MergeOverlappingFaces
+   :value: 49
+
+
+.. py:attribute:: MergeParts
+   :value: 51
+
+
+.. py:attribute:: MergeVolumes
+   :value: 17
+
+
+.. py:attribute:: ModelDiagnostics
+   :value: 57
+
+
+.. py:attribute:: ModifySurfaceOrientations
+   :value: 20
+
+
+.. py:attribute:: ModifyZones
+   :value: 19
+
+
+.. py:attribute:: Morph
+   :value: 22
+
+
+.. py:attribute:: MorphPlayback
+   :value: 27
+
+
+.. py:attribute:: MultiZoneSurfaceMesher
+   :value: 32
+
+
+.. py:attribute:: MultiZoneVolumeMesher
+   :value: 33
+
+
+.. py:attribute:: PatchHoles
+   :value: 16
+
+
+.. py:attribute:: Python
+   :value: 39
+
+
+.. py:attribute:: RemoveLabels
+   :value: 59
+
+
+.. py:attribute:: RepairTopology
+   :value: 52
+
+
+.. py:attribute:: ReplicateMesh
+   :value: 36
+
+
+.. py:attribute:: Revolve
+   :value: 14
+
+
+.. py:attribute:: SALEGenerateMesh
+   :value: 56
+
+
+.. py:attribute:: SaveRecording
+   :value: 26
+
+
+.. py:attribute:: SaveVolumetricSizeField
+   :value: 12
+
+
+.. py:attribute:: SetupEnvironment
+   :value: 3
+
+
+.. py:attribute:: SlicerCheckSlicedLayers
+   :value: 81
+
+
+.. py:attribute:: SlicerCreateMeshLayers
+   :value: 74
+
+
+.. py:attribute:: SlicerDeleteTrappedSlices
+   :value: 80
+
+
+.. py:attribute:: SlicerImproveSlicedPart
+   :value: 78
+
+
+.. py:attribute:: SlicerPostSlicePart
+   :value: 79
+
+
+.. py:attribute:: SolidIGACreateSplines
+   :value: 69
+
+
+.. py:attribute:: SolidIGACreateTetMesh
+   :value: 71
+
+
+.. py:attribute:: SolidIGACreateTriMesh
+   :value: 95
+
+
+.. py:attribute:: SolidIGAImportGeometry
+   :value: 68
+
+
+.. py:attribute:: SolidIGAImportSolverFile
+   :value: 70
+
+
+.. py:attribute:: SolidIGAMapToPhysicalSpace
+   :value: 73
+
+
+.. py:attribute:: SolidIGARefineTetMesh
+   :value: 72
+
+
+.. py:attribute:: SplitEdges
+   :value: 90
+
+
+.. py:attribute:: SplitFaces
+   :value: 93
+
+
+.. py:attribute:: SplitVolumes
+   :value: 89
+
+
+.. py:attribute:: StackerDiagnostics
+   :value: 43
+
+
+.. py:attribute:: StackerFlattenVolume
+   :value: 40
+
+
+.. py:attribute:: StackerMeshVolume
+   :value: 41
+
+
+.. py:attribute:: TopologyMergeVolumes
+   :value: 92
+
+
+.. py:attribute:: Transform
+   :value: 23
+
+
+.. py:attribute:: Undefined
+   :value: 0
+
+
+.. py:attribute:: ValidateMesh
+   :value: 84
+
+
+.. py:attribute:: Verticalize
+   :value: 44
+
+
+.. py:attribute:: VolumeMeshToolAutoNodeMove
+   :value: 83
+
+
+.. py:attribute:: VolumeMeshToolImproveTetrahedrons
+   :value: 82
+
+
+.. py:attribute:: Wrap
+   :value: 38
+
+
+
+
+
+
+.. vale on

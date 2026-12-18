@@ -1,0 +1,99 @@
+.. vale off
+
+
+
+:class:`OrientedFace`
+=====================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.GeometryEngineById.OrientedFace(face: int, sense: Ansys.Mechanical.DataModel.MechanicalEnums.GeometryEngine.EulerOperator.OrientedFace.VolumePlacement)
+
+   Bases: :py:obj:`object`
+
+
+
+.. py:currentmodule:: OrientedFace
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Face`
+            - Face property.
+          * - :py:attr:`~VolumePlacement`
+            - VolumePlacement property.
+
+
+
+
+
+
+
+Property detail
+---------------
+.. py:property:: Face
+   :type: Optional[int]
+
+
+   
+   Face property.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: VolumePlacement
+   :type: Optional[Ansys.Mechanical.DataModel.MechanicalEnums.GeometryEngine.EulerOperator.OrientedFace.VolumePlacement]
+
+
+   
+   VolumePlacement property.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+
+
+
+.. vale on

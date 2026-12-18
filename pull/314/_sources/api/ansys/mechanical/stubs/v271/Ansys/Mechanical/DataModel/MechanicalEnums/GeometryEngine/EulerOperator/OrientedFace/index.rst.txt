@@ -1,0 +1,102 @@
+.. vale off
+
+
+
+
+
+
+
+
+``OrientedFace``
+================================
+
+
+.. py:module:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.GeometryEngine.EulerOperator.OrientedFace
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: OrientedFace
+.. tab-set::
+
+
+
+
+
+    .. tab-item:: Enums
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.GeometryEngine.EulerOperator.OrientedFace.VolumePlacement`
+            - Defines how volume will be added relative to the face normal.
+
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_enum"></span> VolumePlacement</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/DataModel/MechanicalEnums/GeometryEngine/EulerOperator/OrientedFace/VolumePlacement>
+
+
+
+
+
+
+
+
+Description
+-----------
+
+
+OrientedFace module.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+
+
+.. vale on

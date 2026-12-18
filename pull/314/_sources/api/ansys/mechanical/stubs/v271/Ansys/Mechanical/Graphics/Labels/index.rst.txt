@@ -1,0 +1,171 @@
+.. vale off
+
+
+
+
+
+
+
+
+``Labels``
+==========================
+
+
+.. py:module:: ansys.mechanical.stubs.v271.Ansys.Mechanical.Graphics.Labels
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: Labels
+.. tab-set::
+
+
+
+    .. tab-item:: Interfaces
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.Graphics.Labels.ILabel`
+            - This interface contains methods and properties common to all labels.
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.Graphics.Labels.IProbeScoping`
+            - This interface defines the scoping of a probe label.
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.Graphics.Labels.AnnotationLabel`
+            - A class of labels that allows you to place a generic note at a specific location.
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.Graphics.Labels.ElementNodeProbeScoping`
+            - This class defines an element-node probe label scoping.
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.Graphics.Labels.ElementProbeScoping`
+            - This class defines an element-based probe label scoping.
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.Graphics.Labels.LabelManager`
+            - Manages labels and the creation and deletion of them.
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.Graphics.Labels.NodeProbeScoping`
+            - This class defines a node-based probe label scoping.
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.Graphics.Labels.PointProbeScoping`
+            - This class defines a 3D-point based probe label scoping.
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.Graphics.Labels.ProbeLabel`
+            - A class of labels that allows you to probe a value at a specific location.
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_interface"></span> ILabel</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/Graphics/Labels/ILabel>
+    <span class="nf nf-cod-symbol_interface"></span> IProbeScoping</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/Graphics/Labels/IProbeScoping>
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> AnnotationLabel</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/Graphics/Labels/AnnotationLabel>
+    <span class="nf nf-cod-symbol_class"></span> ElementNodeProbeScoping</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/Graphics/Labels/ElementNodeProbeScoping>
+    <span class="nf nf-cod-symbol_class"></span> ElementProbeScoping</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/Graphics/Labels/ElementProbeScoping>
+    <span class="nf nf-cod-symbol_class"></span> LabelManager</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/Graphics/Labels/LabelManager>
+    <span class="nf nf-cod-symbol_class"></span> NodeProbeScoping</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/Graphics/Labels/NodeProbeScoping>
+    <span class="nf nf-cod-symbol_class"></span> PointProbeScoping</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/Graphics/Labels/PointProbeScoping>
+    <span class="nf nf-cod-symbol_class"></span> ProbeLabel</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/Graphics/Labels/ProbeLabel>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+
+Labels module.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+
+
+.. vale on

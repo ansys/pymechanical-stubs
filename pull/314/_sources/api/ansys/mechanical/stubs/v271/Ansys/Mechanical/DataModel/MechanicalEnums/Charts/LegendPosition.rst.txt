@@ -1,0 +1,90 @@
+.. vale off
+
+
+
+:class:`LegendPosition`
+=======================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.Charts.LegendPosition(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   An enum that allows users to control the position of legend being shown on the chart.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: LegendPosition
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~ProgramControlled`
+            - 
+          * - :py:attr:`~Right`
+            - 
+          * - :py:attr:`~Top`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: ProgramControlled
+   :value: 1
+
+
+.. py:attribute:: Right
+   :value: 3
+
+
+.. py:attribute:: Top
+   :value: 2
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

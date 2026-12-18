@@ -1,0 +1,325 @@
+.. vale off
+
+
+
+:class:`VariableType`
+=====================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.Table.VariableType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   An enumeration of the different variable types supported by the tabular data
+    implementation "Ansys.ACT.Automation.Mechanical.Table.Column".
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: VariableType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Acceleration`
+            - 
+          * - :py:attr:`~Angle`
+            - 
+          * - :py:attr:`~AverageFilmTemperature`
+            - 
+          * - :py:attr:`~BulkTemperature`
+            - 
+          * - :py:attr:`~CyclicSectorNumber`
+            - 
+          * - :py:attr:`~DifferenceBetweenSurfaceAndBulkTemperature`
+            - 
+          * - :py:attr:`~Dimensionless`
+            - 
+          * - :py:attr:`~ElementNumber`
+            - 
+          * - :py:attr:`~Force`
+            - 
+          * - :py:attr:`~Frequency`
+            - 
+          * - :py:attr:`~GeometricGap`
+            - 
+          * - :py:attr:`~HarmonicBasedLoad`
+            - 
+          * - :py:attr:`~HeatFlux`
+            - 
+          * - :py:attr:`~HeatGeneration`
+            - 
+          * - :py:attr:`~HeatTransferCoefficient`
+            - 
+          * - :py:attr:`~HeatTransferRate`
+            - 
+          * - :py:attr:`~ID`
+            - 
+          * - :py:attr:`~Length`
+            - 
+          * - :py:attr:`~MultistageHarmonicIndex`
+            - 
+          * - :py:attr:`~NodeNumber`
+            - 
+          * - :py:attr:`~PhaseShift`
+            - 
+          * - :py:attr:`~Power`
+            - 
+          * - :py:attr:`~Pressure`
+            - 
+          * - :py:attr:`~RotationalAccelerationVectorAmplitude`
+            - 
+          * - :py:attr:`~RotationalDamping`
+            - 
+          * - :py:attr:`~RotationalStiffness`
+            - 
+          * - :py:attr:`~RotationalVelocityVectorAmplitude`
+            - 
+          * - :py:attr:`~Stiffness`
+            - 
+          * - :py:attr:`~Strain`
+            - 
+          * - :py:attr:`~StrainScalingFactor`
+            - 
+          * - :py:attr:`~Stress`
+            - 
+          * - :py:attr:`~SurfaceTemperature`
+            - 
+          * - :py:attr:`~Temperature`
+            - 
+          * - :py:attr:`~ThetaCoordinate`
+            - 
+          * - :py:attr:`~Time`
+            - 
+          * - :py:attr:`~Torque`
+            - 
+          * - :py:attr:`~TranslationalDamping`
+            - 
+          * - :py:attr:`~TranslationalStiffness`
+            - 
+          * - :py:attr:`~Unknown`
+            - 
+          * - :py:attr:`~Velocity`
+            - 
+          * - :py:attr:`~XCoordinate`
+            - 
+          * - :py:attr:`~YCoordinate`
+            - 
+          * - :py:attr:`~ZCoordinate`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: Acceleration
+   :value: 1
+
+
+.. py:attribute:: Angle
+   :value: 2
+
+
+.. py:attribute:: AverageFilmTemperature
+   :value: 11
+
+
+.. py:attribute:: BulkTemperature
+   :value: 12
+
+
+.. py:attribute:: CyclicSectorNumber
+   :value: 28
+
+
+.. py:attribute:: DifferenceBetweenSurfaceAndBulkTemperature
+   :value: 14
+
+
+.. py:attribute:: Dimensionless
+   :value: 3
+
+
+.. py:attribute:: ElementNumber
+   :value: 29
+
+
+.. py:attribute:: Force
+   :value: 5
+
+
+.. py:attribute:: Frequency
+   :value: 4
+
+
+.. py:attribute:: GeometricGap
+   :value: 30
+
+
+.. py:attribute:: HarmonicBasedLoad
+   :value: 31
+
+
+.. py:attribute:: HeatFlux
+   :value: 23
+
+
+.. py:attribute:: HeatGeneration
+   :value: 24
+
+
+.. py:attribute:: HeatTransferCoefficient
+   :value: 8
+
+
+.. py:attribute:: HeatTransferRate
+   :value: 25
+
+
+.. py:attribute:: ID
+   :value: 6
+
+
+.. py:attribute:: Length
+   :value: 15
+
+
+.. py:attribute:: MultistageHarmonicIndex
+   :value: 32
+
+
+.. py:attribute:: NodeNumber
+   :value: 33
+
+
+.. py:attribute:: PhaseShift
+   :value: 34
+
+
+.. py:attribute:: Power
+   :value: 41
+
+
+.. py:attribute:: Pressure
+   :value: 7
+
+
+.. py:attribute:: RotationalAccelerationVectorAmplitude
+   :value: 27
+
+
+.. py:attribute:: RotationalDamping
+   :value: 40
+
+
+.. py:attribute:: RotationalStiffness
+   :value: 39
+
+
+.. py:attribute:: RotationalVelocityVectorAmplitude
+   :value: 26
+
+
+.. py:attribute:: Stiffness
+   :value: 42
+
+
+.. py:attribute:: Strain
+   :value: 21
+
+
+.. py:attribute:: StrainScalingFactor
+   :value: 22
+
+
+.. py:attribute:: Stress
+   :value: 9
+
+
+.. py:attribute:: SurfaceTemperature
+   :value: 13
+
+
+.. py:attribute:: Temperature
+   :value: 10
+
+
+.. py:attribute:: ThetaCoordinate
+   :value: 16
+
+
+.. py:attribute:: Time
+   :value: 17
+
+
+.. py:attribute:: Torque
+   :value: 36
+
+
+.. py:attribute:: TranslationalDamping
+   :value: 38
+
+
+.. py:attribute:: TranslationalStiffness
+   :value: 37
+
+
+.. py:attribute:: Unknown
+   :value: 0
+
+
+.. py:attribute:: Velocity
+   :value: 35
+
+
+.. py:attribute:: XCoordinate
+   :value: 18
+
+
+.. py:attribute:: YCoordinate
+   :value: 19
+
+
+.. py:attribute:: ZCoordinate
+   :value: 20
+
+
+
+
+
+
+.. vale on
