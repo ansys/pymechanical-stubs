@@ -14,7 +14,6 @@ on:
           - '261'
           - '252'
           - '251'
-          - '242'
         default: '271'
       python-version:
         description: "Create stubs using the following python version:"
@@ -144,8 +143,8 @@ jobs:
       - id: set-matrix
         run: |
           # Run all stable mechanical versions release tags
-          # For pull requests and merges use latest stable versions (242-271)
-          # Documentation is only generated for 242-271
+          # For pull requests and merges use latest stable versions (251-271)
+          # Documentation is only generated for 251-271
           if ${{ github.event_name == 'workflow_dispatch' }}; then
             echo "stubs_matrix<<DELIMITER" >> ${GITHUB_OUTPUT}
             echo "{\"mechanical\":[{\"image\":\"${{ needs.set-mechanical-versions.outputs.image }}\",\"version\":\"${{ needs.set-mechanical-versions.outputs.version }}\"}],\"python-version\":${{ needs.set-mechanical-versions.outputs.stubs-python-version }}}" >> ${GITHUB_OUTPUT}
@@ -153,10 +152,10 @@ jobs:
             echo "doc_build_matrix={\"mechanical-revn\":[${{ needs.set-mechanical-versions.outputs.version }}],\"python-version\":[${{ env.MAIN_PYTHON_VERSION }}]}" >> $GITHUB_OUTPUT
           else
             echo "stubs_matrix<<DELIMITER" >> ${GITHUB_OUTPUT}
-            echo "{\"mechanical\":[{\"image\":\"24.2.0\",\"version\":\"242\"},{\"image\":\"25.1.0\",\"version\":\"251\"},{\"image\":\"25.2.0\",\"version\":\"252\"},{\"image\":\"26.1.0\",\"version\":\"261\"},{\"image\":\"27.1.0\",\"version\":\"271\"}],\"python-version\":${{ needs.set-mechanical-versions.outputs.stubs-python-version }}}" >> ${GITHUB_OUTPUT}
+            echo "{\"mechanical\":[{\"image\":\"25.1.0\",\"version\":\"251\"},{\"image\":\"25.2.0\",\"version\":\"252\"},{\"image\":\"26.1.0\",\"version\":\"261\"},{\"image\":\"27.1.0\",\"version\":\"271\"}],\"python-version\":${{ needs.set-mechanical-versions.outputs.stubs-python-version }}}" >> ${GITHUB_OUTPUT}
             echo "DELIMITER" >> ${GITHUB_OUTPUT}
 
-            echo "doc_build_matrix={\"mechanical-revn\":['242','251', '252', '261', '271'],\"python-version\":[${{ env.MAIN_PYTHON_VERSION }}]}" >> $GITHUB_OUTPUT
+            echo "doc_build_matrix={\"mechanical-revn\":['251', '252', '261', '271'],\"python-version\":[${{ env.MAIN_PYTHON_VERSION }}]}" >> $GITHUB_OUTPUT
           fi
 
           echo "test_matrix={\"os\":['ubuntu-latest', 'windows-latest'],\"python-version\":${{ needs.set-mechanical-versions.outputs.python-version }}}" >> $GITHUB_OUTPUT
@@ -372,15 +371,6 @@ jobs:
         package-path: "${{ env.PACKAGE_PATH }}"
         python-version: ${{ env.MAIN_PYTHON_VERSION }}
         mechanical-revn: "v${{ inputs.mechanical-version }}"
-
-    - name: "Download v242 stubs"
-      if: github.event_name != 'workflow_dispatch'
-      uses: ./.github/workflows/setup-stubs/
-      with:
-        folder-pattern: "v242-${{ env.MAIN_PYTHON_VERSION }}"
-        package-path: "${{ env.PACKAGE_PATH }}"
-        python-version: ${{ env.MAIN_PYTHON_VERSION }}
-        mechanical-revn: "v242"
 
     - name: "Download v251 stubs"
       if: github.event_name != 'workflow_dispatch'
