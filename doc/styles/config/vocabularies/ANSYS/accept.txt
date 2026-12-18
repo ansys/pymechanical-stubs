@@ -9,5 +9,6 @@ pythonnet's
 namespaces
 sublicense
 subpackages
+synopsys
 Synopsys
 toctree

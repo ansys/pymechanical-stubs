@@ -47,6 +47,30 @@ PyMechanical Stubs generates ``__init__.py`` files from assembly files in the Me
 application to create python files that can be used for autocomplete with PyMechanical.
 Stubs are generated for each version of Mechanical, starting with 2024 R1.
 
+The following table shows which Mechanical versions are available in each release of
+PyMechanical Stubs. Release ranges share the same Mechanical version coverage.
+
+.. list-table:: Mechanical versions by PyMechanical Stubs release
+   :header-rows: 1
+
+   * - PyMechanical Stubs release
+     - Mechanical versions
+   * - 0.1.0 to 0.1.5
+     - 2024 R1 & 2024 R2
+   * - 0.1.6
+     - 2024 R1 to 2025 R1
+   * - 0.1.7 to 0.1.9
+     - 2024 R1 to 2025 R2
+   * - 0.1.10 to 0.1.15
+     - 2024 R2 to 2026 R1
+   * - 0.1.16
+     - 2024 R2 to 2027 R1
+   * - 0.1.17
+     - 2025 R1 to 2027 R1
+
+Mechanical 2024 R1 is not included in releases 0.1.10 and later.
+Mechanical 2024 R2 is not included in releases 0.1.17 and later.
+
 ``clr-stubs`` generate Python stubs for .NET assemblies using pythonnet. These stubs are intended
 to be used by the autocomplete engine of editors like Atom, Sublime, and VS Code, as well as
 for python documentation generation (for example, with Sphinx)
