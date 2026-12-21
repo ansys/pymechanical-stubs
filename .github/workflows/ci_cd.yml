@@ -683,7 +683,7 @@ jobs:
           path: documentation-html
           retention-days: 7
 
-      - name: "Create fake PDF"
+      - name: "Create placeholder PDF"
         if: |
           github.event_name == 'workflow_dispatch' ||
           matrix.python-version == env.MAIN_PYTHON_VERSION
