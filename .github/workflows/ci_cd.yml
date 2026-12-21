@@ -666,6 +666,8 @@ jobs:
             done
           }
 
+          ls -lR $(pwd)/$combined_folder_name
+
           combine_documentation "documentation-html"
 
           # Regenerate index.html redirect after combining, pointing to the
