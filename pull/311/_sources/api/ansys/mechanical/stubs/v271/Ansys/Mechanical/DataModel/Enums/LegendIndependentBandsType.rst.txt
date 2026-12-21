@@ -1,0 +1,99 @@
+.. vale off
+
+
+
+:class:`LegendIndependentBandsType`
+===================================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.LegendIndependentBandsType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Specifies the legend bands types rendered independently of the main scale.
+
+   Unlike standard bands that blend or transition smoothly,
+   independent bands maintain hard boundaries between the rest
+   of the bands to ensure they remain distinct.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: LegendIndependentBandsType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Both`
+            - 
+          * - :py:attr:`~Bottom`
+            - 
+          * - :py:attr:`~None_`
+            - 
+          * - :py:attr:`~Top`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: Both
+   :value: 4
+
+
+.. py:attribute:: Bottom
+   :value: 3
+
+
+.. py:attribute:: None_
+   :value: 1
+
+
+.. py:attribute:: Top
+   :value: 2
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

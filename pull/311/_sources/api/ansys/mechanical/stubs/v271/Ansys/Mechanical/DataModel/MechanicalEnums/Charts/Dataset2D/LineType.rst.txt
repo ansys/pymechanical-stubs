@@ -1,0 +1,84 @@
+.. vale off
+
+
+
+:class:`LineType`
+=================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.Charts.Dataset2D.LineType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   An enum that allows user to control the display of dataset with respect to showing lines and markers on the chart. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: LineType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~LinesAndMarkers`
+            - 
+          * - :py:attr:`~LinesOnly`
+            - 
+          * - :py:attr:`~MarkersOnly`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: LinesAndMarkers
+   :value: 2
+
+
+.. py:attribute:: LinesOnly
+   :value: 1
+
+
+.. py:attribute:: MarkersOnly
+   :value: 0
+
+
+
+
+
+
+.. vale on

@@ -1,0 +1,1512 @@
+.. vale off
+
+
+
+:class:`ControlType`
+====================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.MeshWorkflow.ControlType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   To select the mesh workflow control type.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: ControlType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~AddPrescribedPoints`
+            - 
+          * - :py:attr:`~AddPrescribedPointsFromFile`
+            - 
+          * - :py:attr:`~AdvancedScopeMorphing`
+            - 
+          * - :py:attr:`~AdvancedSolverMorphing`
+            - 
+          * - :py:attr:`~AdvancedTessellationDiagnostics`
+            - 
+          * - :py:attr:`~AdvancedTopologyDiagnostics`
+            - 
+          * - :py:attr:`~AnnularHoleFilling`
+            - 
+          * - :py:attr:`~AspectRatioValidation`
+            - 
+          * - :py:attr:`~AutoBlock`
+            - 
+          * - :py:attr:`~AutoBlockAutoPlanarCut`
+            - 
+          * - :py:attr:`~AutoBlockExistingLoopsCut`
+            - 
+          * - :py:attr:`~AutoBlockManualPlanarCut`
+            - 
+          * - :py:attr:`~AutoBlockUserNames`
+            - 
+          * - :py:attr:`~AutoNodeMove`
+            - 
+          * - :py:attr:`~AutoQuadConversion`
+            - 
+          * - :py:attr:`~AutoQuadHoleAndFeatureTreatment`
+            - 
+          * - :py:attr:`~AutoQuadMeshing`
+            - 
+          * - :py:attr:`~AutoQuadTopologyDefeature`
+            - 
+          * - :py:attr:`~AutoQuadTopologyRepair`
+            - 
+          * - :py:attr:`~AutoRepair`
+            - 
+          * - :py:attr:`~CADImport`
+            - 
+          * - :py:attr:`~CADOptionsDiscovery`
+            - 
+          * - :py:attr:`~CADOptionsDomainCreation`
+            - 
+          * - :py:attr:`~CADOptionsParasolid`
+            - 
+          * - :py:attr:`~CADOptionsSTL`
+            - 
+          * - :py:attr:`~CADOptionsStride`
+            - 
+          * - :py:attr:`~CADOptionsWorkbench`
+            - 
+          * - :py:attr:`~CheckSlicedLayers`
+            - 
+          * - :py:attr:`~Checkpoint`
+            - 
+          * - :py:attr:`~Connect`
+            - 
+          * - :py:attr:`~ConnectFacePairs`
+            - 
+          * - :py:attr:`~ConnectMultiTolerances`
+            - 
+          * - :py:attr:`~ConstantFidelityWrapper`
+            - 
+          * - :py:attr:`~ConstantSizeEdgeMesher`
+            - 
+          * - :py:attr:`~ConstantSizeMultiZoneSurfaceMesher`
+            - 
+          * - :py:attr:`~ConstantSizeMultiZoneVolumeMesher`
+            - 
+          * - :py:attr:`~ConstantSizeSurfaceMesh`
+            - 
+          * - :py:attr:`~ConstantSizeVolumeMesh`
+            - 
+          * - :py:attr:`~ConstantSizeWrap`
+            - 
+          * - :py:attr:`~CuboidalEnclosure`
+            - 
+          * - :py:attr:`~Custom`
+            - 
+          * - :py:attr:`~CustomNamesEnclosure`
+            - 
+          * - :py:attr:`~CustomNamesExtrusion`
+            - 
+          * - :py:attr:`~CustomNamesWrap`
+            - 
+          * - :py:attr:`~CyclicRegionDiagnostics`
+            - 
+          * - :py:attr:`~CylindricalScalingMorphing`
+            - 
+          * - :py:attr:`~Delete`
+            - 
+          * - :py:attr:`~DeleteTrappedSlices`
+            - 
+          * - :py:attr:`~DetectClusters`
+            - 
+          * - :py:attr:`~DetectContactPairs`
+            - 
+          * - :py:attr:`~DomainStatistics`
+            - 
+          * - :py:attr:`~EdgeBiasingEdgeMesher`
+            - 
+          * - :py:attr:`~EdgeBiasingMultiZoneMesher`
+            - 
+          * - :py:attr:`~EdgeMerging`
+            - 
+          * - :py:attr:`~EdgeSplittingLocation`
+            - 
+          * - :py:attr:`~EdgeSplittingNumberOfSegments`
+            - 
+          * - :py:attr:`~EdgeSplittingUserNames`
+            - 
+          * - :py:attr:`~EdgeSuppression`
+            - 
+          * - :py:attr:`~EdgesOfFacesRepair`
+            - 
+          * - :py:attr:`~EditMeshMergeFaces`
+            - 
+          * - :py:attr:`~EditMeshSeparateFaces`
+            - 
+          * - :py:attr:`~ElementQualityValidation`
+            - 
+          * - :py:attr:`~Extrusion`
+            - 
+          * - :py:attr:`~FaceMerging`
+            - 
+          * - :py:attr:`~FaceMergingControl`
+            - 
+          * - :py:attr:`~FacePinching`
+            - 
+          * - :py:attr:`~FaceSplittingMidEdge`
+            - 
+          * - :py:attr:`~FaceSplittingPlane`
+            - 
+          * - :py:attr:`~FaceSplittingTwoVertices`
+            - 
+          * - :py:attr:`~FaceSplittingUserNames`
+            - 
+          * - :py:attr:`~FilletDetection`
+            - 
+          * - :py:attr:`~FilletMorphing`
+            - 
+          * - :py:attr:`~FlexPCBMorphing`
+            - 
+          * - :py:attr:`~FlexPCBMorphingBendDefinition`
+            - 
+          * - :py:attr:`~FlexPCBMorphingBendDefinitionEdgeBased`
+            - 
+          * - :py:attr:`~FlexPCBMorphingBendDefinitionPointBased`
+            - 
+          * - :py:attr:`~Fuse`
+            - 
+          * - :py:attr:`~FuseMultiTolerances`
+            - 
+          * - :py:attr:`~GeometricVolumeMesher`
+            - 
+          * - :py:attr:`~GeometryFidelity`
+            - 
+          * - :py:attr:`~GrainsGeneration`
+            - 
+          * - :py:attr:`~GrainsGenerationCylinder`
+            - 
+          * - :py:attr:`~GrainsGenerationEllipsoid`
+            - 
+          * - :py:attr:`~GrainsGenerationHex`
+            - 
+          * - :py:attr:`~GrainsGenerationSphere`
+            - 
+          * - :py:attr:`~HemiCuboidalEnclosure`
+            - 
+          * - :py:attr:`~HemisphereEnclosure`
+            - 
+          * - :py:attr:`~HexDominant`
+            - 
+          * - :py:attr:`~HintMorphing`
+            - 
+          * - :py:attr:`~HoleClosing`
+            - 
+          * - :py:attr:`~HoleDetection`
+            - 
+          * - :py:attr:`~HoleFilling`
+            - 
+          * - :py:attr:`~HolePatching`
+            - 
+          * - :py:attr:`~IGASolverFileExport`
+            - 
+          * - :py:attr:`~IGASplineConversion`
+            - 
+          * - :py:attr:`~ImageGeneration`
+            - 
+          * - :py:attr:`~ImageGenerationOrbitCamera`
+            - 
+          * - :py:attr:`~ImageGenerationPointCamera`
+            - 
+          * - :py:attr:`~ImproveSlicedPart`
+            - 
+          * - :py:attr:`~ImproveSurfaceMeshCleanUp`
+            - 
+          * - :py:attr:`~ImproveSurfaceMeshProjectionOnGeometry`
+            - 
+          * - :py:attr:`~ImproveSurfaceMeshQuadsToTrianglesSplitting`
+            - 
+          * - :py:attr:`~ImproveSurfaceMeshSecondOrderConversion`
+            - 
+          * - :py:attr:`~ImproveTetrahedrons`
+            - 
+          * - :py:attr:`~ImproveVolumeMeshAutoNodeMove`
+            - 
+          * - :py:attr:`~ImproveVolumeMeshSecondOrderConversion`
+            - 
+          * - :py:attr:`~InflationMultiZoneMesher`
+            - 
+          * - :py:attr:`~Interactive`
+            - 
+          * - :py:attr:`~InteriorEdgeSuppression`
+            - 
+          * - :py:attr:`~InteriorVertexDeletion`
+            - 
+          * - :py:attr:`~IrregularShapeConvexEnclosure`
+            - 
+          * - :py:attr:`~IrregularShapeHemiConvexEnclosure`
+            - 
+          * - :py:attr:`~JacobianRatioCornerNodesValidation`
+            - 
+          * - :py:attr:`~JacobianRatioGaussPointsValidation`
+            - 
+          * - :py:attr:`~JacobianRatioMAPDLValidation`
+            - 
+          * - :py:attr:`~LabelAdditionByExpression`
+            - 
+          * - :py:attr:`~LabelAdditionByProximity`
+            - 
+          * - :py:attr:`~LabelAdditionByScope`
+            - 
+          * - :py:attr:`~LabelRemovalByScope`
+            - 
+          * - :py:attr:`~LeakPrevention`
+            - 
+          * - :py:attr:`~LoadRecording`
+            - 
+          * - :py:attr:`~MappedMeshingMultiZoneMesher`
+            - 
+          * - :py:attr:`~MatchControlMultiZoneMesher`
+            - 
+          * - :py:attr:`~MaterialPoint`
+            - 
+          * - :py:attr:`~MergeNodes`
+            - 
+          * - :py:attr:`~MergeOverlappingFaces`
+            - 
+          * - :py:attr:`~MeshCheckValidation`
+            - 
+          * - :py:attr:`~MeshExport`
+            - 
+          * - :py:attr:`~MeshImport`
+            - 
+          * - :py:attr:`~MeshLayerCreation`
+            - 
+          * - :py:attr:`~MeshReplication`
+            - 
+          * - :py:attr:`~MeshStatistics`
+            - 
+          * - :py:attr:`~MeshValidation`
+            - 
+          * - :py:attr:`~NumberOfDivisionsOnEdges`
+            - 
+          * - :py:attr:`~NumenSurfaceMesher`
+            - 
+          * - :py:attr:`~OffsetMorphing`
+            - 
+          * - :py:attr:`~PartEnclosure`
+            - 
+          * - :py:attr:`~PartialDefeature`
+            - 
+          * - :py:attr:`~PartsMerging`
+            - 
+          * - :py:attr:`~PlaneProjectionMorphing`
+            - 
+          * - :py:attr:`~PlaybackMorphing`
+            - 
+          * - :py:attr:`~PostSlicePart`
+            - 
+          * - :py:attr:`~PrismsAdvanced`
+            - 
+          * - :py:attr:`~PrismsGeneration`
+            - 
+          * - :py:attr:`~PyPrimeMeshScript`
+            - 
+          * - :py:attr:`~PythonScript`
+            - 
+          * - :py:attr:`~PythonVariable`
+            - 
+          * - :py:attr:`~QuadBoundaryLayer`
+            - 
+          * - :py:attr:`~QuadMeshAdvancedOptions`
+            - 
+          * - :py:attr:`~RecordingMorphing`
+            - 
+          * - :py:attr:`~RenameZone`
+            - 
+          * - :py:attr:`~ResolveIntersections`
+            - 
+          * - :py:attr:`~ResolveSurfaceOverlaps`
+            - 
+          * - :py:attr:`~ResolveSurfaceOverlaps_MultiTolerances`
+            - 
+          * - :py:attr:`~RevertSurfaceOrientation`
+            - 
+          * - :py:attr:`~Revolve`
+            - 
+          * - :py:attr:`~RotationMorphing`
+            - 
+          * - :py:attr:`~SALEControlPoints`
+            - 
+          * - :py:attr:`~SALETrim`
+            - 
+          * - :py:attr:`~SaveMorphing`
+            - 
+          * - :py:attr:`~ScalingExtrusion`
+            - 
+          * - :py:attr:`~SetSOLSH190`
+            - 
+          * - :py:attr:`~Setup`
+            - 
+          * - :py:attr:`~SharpAngleFaceRemoval`
+            - 
+          * - :py:attr:`~ShortEdgeCollapse`
+            - 
+          * - :py:attr:`~SingleZoneCreation`
+            - 
+          * - :py:attr:`~SizeFieldEdgeMesher`
+            - 
+          * - :py:attr:`~SizeFieldMultiZoneSurfaceMesher`
+            - 
+          * - :py:attr:`~SizeFieldMultiZoneVolumeMesher`
+            - 
+          * - :py:attr:`~SizeFieldSurfaceMesher`
+            - 
+          * - :py:attr:`~SizeFieldVolumeMesher`
+            - 
+          * - :py:attr:`~SizeFieldWrap`
+            - 
+          * - :py:attr:`~SkewnessValidation`
+            - 
+          * - :py:attr:`~SlidingConstraintLine`
+            - 
+          * - :py:attr:`~SlidingConstraintPlane`
+            - 
+          * - :py:attr:`~SlidingConstraintSurface`
+            - 
+          * - :py:attr:`~SolderBallCreation`
+            - 
+          * - :py:attr:`~SolidIGAGeometryImport`
+            - 
+          * - :py:attr:`~SolidIGAPhysicalSpaceMapping`
+            - 
+          * - :py:attr:`~SolidIGASolverFileImport`
+            - 
+          * - :py:attr:`~SolidIGASplineCreation`
+            - 
+          * - :py:attr:`~SolidIGATetMeshCreation`
+            - 
+          * - :py:attr:`~SolidIGATetMeshRefinement`
+            - 
+          * - :py:attr:`~SolidIGATriMeshCreation`
+            - 
+          * - :py:attr:`~SourceTargetMorphing`
+            - 
+          * - :py:attr:`~SphericalEnclosure`
+            - 
+          * - :py:attr:`~SphericalScalingMorphing`
+            - 
+          * - :py:attr:`~StackableBodiesDetection`
+            - 
+          * - :py:attr:`~StackerDiagnostics`
+            - 
+          * - :py:attr:`~StackerVolumeFlattening`
+            - 
+          * - :py:attr:`~StackerVolumeMeshing`
+            - 
+          * - :py:attr:`~SurfaceDiagnostics`
+            - 
+          * - :py:attr:`~SymmetryCyclicRegion`
+            - 
+          * - :py:attr:`~SymmetryCyclicRegionGenericBoundaries`
+            - 
+          * - :py:attr:`~TetCollapseValidation`
+            - 
+          * - :py:attr:`~ThinFaceRemoval`
+            - 
+          * - :py:attr:`~TopologyCreation`
+            - 
+          * - :py:attr:`~TopologyDeletion`
+            - 
+          * - :py:attr:`~TopologyDiagnostics`
+            - 
+          * - :py:attr:`~TopologyMergeVolumes`
+            - 
+          * - :py:attr:`~TopologyProtection`
+            - 
+          * - :py:attr:`~TopologyProtectionMultiZoneMesher`
+            - 
+          * - :py:attr:`~TopologyValidation`
+            - 
+          * - :py:attr:`~TransformAligning`
+            - 
+          * - :py:attr:`~TransformRotation`
+            - 
+          * - :py:attr:`~TransformSphericalScaling`
+            - 
+          * - :py:attr:`~TransformTranslation`
+            - 
+          * - :py:attr:`~TranslationMorphing`
+            - 
+          * - :py:attr:`~TubeSplitting`
+            - 
+          * - :py:attr:`~Undefined`
+            - 
+          * - :py:attr:`~UserNamesAdvancedTopologyDiagnostics`
+            - 
+          * - :py:attr:`~UserNamesFailedTopology`
+            - 
+          * - :py:attr:`~UserNamesNewTopology`
+            - 
+          * - :py:attr:`~UserNamesSolderBall`
+            - 
+          * - :py:attr:`~UserNamesStackableBodiesDetection`
+            - 
+          * - :py:attr:`~UserNamesStackerVolumeFlattening`
+            - 
+          * - :py:attr:`~UserNamesSurfaceDiagnostics`
+            - 
+          * - :py:attr:`~UserNamesTopologyDiagnostics`
+            - 
+          * - :py:attr:`~UserNamesVolumetricSizeField`
+            - 
+          * - :py:attr:`~Verticalize`
+            - 
+          * - :py:attr:`~VerticalizeAdvanced`
+            - 
+          * - :py:attr:`~VolumeExtraction`
+            - 
+          * - :py:attr:`~VolumeSplittingAdvanced`
+            - 
+          * - :py:attr:`~VolumeSplittingBlend`
+            - 
+          * - :py:attr:`~VolumeSplittingLoop`
+            - 
+          * - :py:attr:`~VolumeSplittingPlane`
+            - 
+          * - :py:attr:`~VolumeSplittingUserNames`
+            - 
+          * - :py:attr:`~VolumesMerging`
+            - 
+          * - :py:attr:`~VolumetricSizeFieldBOI`
+            - 
+          * - :py:attr:`~VolumetricSizeFieldCurvature`
+            - 
+          * - :py:attr:`~VolumetricSizeFieldLoad`
+            - 
+          * - :py:attr:`~VolumetricSizeFieldMaxSize`
+            - 
+          * - :py:attr:`~VolumetricSizeFieldProximity`
+            - 
+          * - :py:attr:`~VolumetricSizeFieldSave`
+            - 
+          * - :py:attr:`~WarpingAngleValidation`
+            - 
+          * - :py:attr:`~WeldCreation`
+            - 
+          * - :py:attr:`~WrapSpecificSurfaceMesh`
+            - 
+          * - :py:attr:`~ZoneMaterialAssignment`
+            - 
+          * - :py:attr:`~ZonePropertiesDeletion`
+            - 
+          * - :py:attr:`~ZonePropertySetting`
+            - 
+          * - :py:attr:`~ZoneThicknessAssignment`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: AddPrescribedPoints
+   :value: 103
+
+
+.. py:attribute:: AddPrescribedPointsFromFile
+   :value: 104
+
+
+.. py:attribute:: AdvancedScopeMorphing
+   :value: 65
+
+
+.. py:attribute:: AdvancedSolverMorphing
+   :value: 66
+
+
+.. py:attribute:: AdvancedTessellationDiagnostics
+   :value: 161
+
+
+.. py:attribute:: AdvancedTopologyDiagnostics
+   :value: 183
+
+
+.. py:attribute:: AnnularHoleFilling
+   :value: 33
+
+
+.. py:attribute:: AspectRatioValidation
+   :value: 207
+
+
+.. py:attribute:: AutoBlock
+   :value: 192
+
+
+.. py:attribute:: AutoBlockAutoPlanarCut
+   :value: 194
+
+
+.. py:attribute:: AutoBlockExistingLoopsCut
+   :value: 196
+
+
+.. py:attribute:: AutoBlockManualPlanarCut
+   :value: 195
+
+
+.. py:attribute:: AutoBlockUserNames
+   :value: 193
+
+
+.. py:attribute:: AutoNodeMove
+   :value: 202
+
+
+.. py:attribute:: AutoQuadConversion
+   :value: 173
+
+
+.. py:attribute:: AutoQuadHoleAndFeatureTreatment
+   :value: 169
+
+
+.. py:attribute:: AutoQuadMeshing
+   :value: 172
+
+
+.. py:attribute:: AutoQuadTopologyDefeature
+   :value: 171
+
+
+.. py:attribute:: AutoQuadTopologyRepair
+   :value: 170
+
+
+.. py:attribute:: AutoRepair
+   :value: 145
+
+
+.. py:attribute:: CADImport
+   :value: 121
+
+
+.. py:attribute:: CADOptionsDiscovery
+   :value: 126
+
+
+.. py:attribute:: CADOptionsDomainCreation
+   :value: 127
+
+
+.. py:attribute:: CADOptionsParasolid
+   :value: 123
+
+
+.. py:attribute:: CADOptionsSTL
+   :value: 122
+
+
+.. py:attribute:: CADOptionsStride
+   :value: 124
+
+
+.. py:attribute:: CADOptionsWorkbench
+   :value: 125
+
+
+.. py:attribute:: CheckSlicedLayers
+   :value: 200
+
+
+.. py:attribute:: Checkpoint
+   :value: 3
+
+
+.. py:attribute:: Connect
+   :value: 128
+
+
+.. py:attribute:: ConnectFacePairs
+   :value: 130
+
+
+.. py:attribute:: ConnectMultiTolerances
+   :value: 129
+
+
+.. py:attribute:: ConstantFidelityWrapper
+   :value: 107
+
+
+.. py:attribute:: ConstantSizeEdgeMesher
+   :value: 71
+
+
+.. py:attribute:: ConstantSizeMultiZoneSurfaceMesher
+   :value: 86
+
+
+.. py:attribute:: ConstantSizeMultiZoneVolumeMesher
+   :value: 88
+
+
+.. py:attribute:: ConstantSizeSurfaceMesh
+   :value: 74
+
+
+.. py:attribute:: ConstantSizeVolumeMesh
+   :value: 82
+
+
+.. py:attribute:: ConstantSizeWrap
+   :value: 105
+
+
+.. py:attribute:: CuboidalEnclosure
+   :value: 10
+
+
+.. py:attribute:: Custom
+   :value: 1
+
+
+.. py:attribute:: CustomNamesEnclosure
+   :value: 13
+
+
+.. py:attribute:: CustomNamesExtrusion
+   :value: 30
+
+
+.. py:attribute:: CustomNamesWrap
+   :value: 109
+
+
+.. py:attribute:: CyclicRegionDiagnostics
+   :value: 162
+
+
+.. py:attribute:: CylindricalScalingMorphing
+   :value: 43
+
+
+.. py:attribute:: Delete
+   :value: 6
+
+
+.. py:attribute:: DeleteTrappedSlices
+   :value: 199
+
+
+.. py:attribute:: DetectClusters
+   :value: 215
+
+
+.. py:attribute:: DetectContactPairs
+   :value: 216
+
+
+.. py:attribute:: DomainStatistics
+   :value: 239
+
+
+.. py:attribute:: EdgeBiasingEdgeMesher
+   :value: 73
+
+
+.. py:attribute:: EdgeBiasingMultiZoneMesher
+   :value: 91
+
+
+.. py:attribute:: EdgeMerging
+   :value: 229
+
+
+.. py:attribute:: EdgeSplittingLocation
+   :value: 226
+
+
+.. py:attribute:: EdgeSplittingNumberOfSegments
+   :value: 227
+
+
+.. py:attribute:: EdgeSplittingUserNames
+   :value: 228
+
+
+.. py:attribute:: EdgeSuppression
+   :value: 137
+
+
+.. py:attribute:: EdgesOfFacesRepair
+   :value: 148
+
+
+.. py:attribute:: EditMeshMergeFaces
+   :value: 191
+
+
+.. py:attribute:: EditMeshSeparateFaces
+   :value: 190
+
+
+.. py:attribute:: ElementQualityValidation
+   :value: 206
+
+
+.. py:attribute:: Extrusion
+   :value: 28
+
+
+.. py:attribute:: FaceMerging
+   :value: 136
+
+
+.. py:attribute:: FaceMergingControl
+   :value: 235
+
+
+.. py:attribute:: FacePinching
+   :value: 142
+
+
+.. py:attribute:: FaceSplittingMidEdge
+   :value: 232
+
+
+.. py:attribute:: FaceSplittingPlane
+   :value: 231
+
+
+.. py:attribute:: FaceSplittingTwoVertices
+   :value: 233
+
+
+.. py:attribute:: FaceSplittingUserNames
+   :value: 234
+
+
+.. py:attribute:: FilletDetection
+   :value: 214
+
+
+.. py:attribute:: FilletMorphing
+   :value: 48
+
+
+.. py:attribute:: FlexPCBMorphing
+   :value: 49
+
+
+.. py:attribute:: FlexPCBMorphingBendDefinition
+   :value: 50
+
+
+.. py:attribute:: FlexPCBMorphingBendDefinitionEdgeBased
+   :value: 52
+
+
+.. py:attribute:: FlexPCBMorphingBendDefinitionPointBased
+   :value: 51
+
+
+.. py:attribute:: Fuse
+   :value: 131
+
+
+.. py:attribute:: FuseMultiTolerances
+   :value: 132
+
+
+.. py:attribute:: GeometricVolumeMesher
+   :value: 80
+
+
+.. py:attribute:: GeometryFidelity
+   :value: 106
+
+
+.. py:attribute:: GrainsGeneration
+   :value: 39
+
+
+.. py:attribute:: GrainsGenerationCylinder
+   :value: 42
+
+
+.. py:attribute:: GrainsGenerationEllipsoid
+   :value: 41
+
+
+.. py:attribute:: GrainsGenerationHex
+   :value: 168
+
+
+.. py:attribute:: GrainsGenerationSphere
+   :value: 40
+
+
+.. py:attribute:: HemiCuboidalEnclosure
+   :value: 237
+
+
+.. py:attribute:: HemisphereEnclosure
+   :value: 9
+
+
+.. py:attribute:: HexDominant
+   :value: 85
+
+
+.. py:attribute:: HintMorphing
+   :value: 63
+
+
+.. py:attribute:: HoleClosing
+   :value: 143
+
+
+.. py:attribute:: HoleDetection
+   :value: 151
+
+
+.. py:attribute:: HoleFilling
+   :value: 32
+
+
+.. py:attribute:: HolePatching
+   :value: 34
+
+
+.. py:attribute:: IGASolverFileExport
+   :value: 175
+
+
+.. py:attribute:: IGASplineConversion
+   :value: 174
+
+
+.. py:attribute:: ImageGeneration
+   :value: 218
+
+
+.. py:attribute:: ImageGenerationOrbitCamera
+   :value: 220
+
+
+.. py:attribute:: ImageGenerationPointCamera
+   :value: 219
+
+
+.. py:attribute:: ImproveSlicedPart
+   :value: 197
+
+
+.. py:attribute:: ImproveSurfaceMeshCleanUp
+   :value: 99
+
+
+.. py:attribute:: ImproveSurfaceMeshProjectionOnGeometry
+   :value: 97
+
+
+.. py:attribute:: ImproveSurfaceMeshQuadsToTrianglesSplitting
+   :value: 96
+
+
+.. py:attribute:: ImproveSurfaceMeshSecondOrderConversion
+   :value: 95
+
+
+.. py:attribute:: ImproveTetrahedrons
+   :value: 201
+
+
+.. py:attribute:: ImproveVolumeMeshAutoNodeMove
+   :value: 100
+
+
+.. py:attribute:: ImproveVolumeMeshSecondOrderConversion
+   :value: 101
+
+
+.. py:attribute:: InflationMultiZoneMesher
+   :value: 90
+
+
+.. py:attribute:: Interactive
+   :value: 134
+
+
+.. py:attribute:: InteriorEdgeSuppression
+   :value: 146
+
+
+.. py:attribute:: InteriorVertexDeletion
+   :value: 147
+
+
+.. py:attribute:: IrregularShapeConvexEnclosure
+   :value: 11
+
+
+.. py:attribute:: IrregularShapeHemiConvexEnclosure
+   :value: 12
+
+
+.. py:attribute:: JacobianRatioCornerNodesValidation
+   :value: 209
+
+
+.. py:attribute:: JacobianRatioGaussPointsValidation
+   :value: 210
+
+
+.. py:attribute:: JacobianRatioMAPDLValidation
+   :value: 208
+
+
+.. py:attribute:: LabelAdditionByExpression
+   :value: 165
+
+
+.. py:attribute:: LabelAdditionByProximity
+   :value: 164
+
+
+.. py:attribute:: LabelAdditionByScope
+   :value: 163
+
+
+.. py:attribute:: LabelRemovalByScope
+   :value: 166
+
+
+.. py:attribute:: LeakPrevention
+   :value: 110
+
+
+.. py:attribute:: LoadRecording
+   :value: 68
+
+
+.. py:attribute:: MappedMeshingMultiZoneMesher
+   :value: 92
+
+
+.. py:attribute:: MatchControlMultiZoneMesher
+   :value: 93
+
+
+.. py:attribute:: MaterialPoint
+   :value: 111
+
+
+.. py:attribute:: MergeNodes
+   :value: 152
+
+
+.. py:attribute:: MergeOverlappingFaces
+   :value: 133
+
+
+.. py:attribute:: MeshCheckValidation
+   :value: 213
+
+
+.. py:attribute:: MeshExport
+   :value: 5
+
+
+.. py:attribute:: MeshImport
+   :value: 4
+
+
+.. py:attribute:: MeshLayerCreation
+   :value: 187
+
+
+.. py:attribute:: MeshReplication
+   :value: 102
+
+
+.. py:attribute:: MeshStatistics
+   :value: 238
+
+
+.. py:attribute:: MeshValidation
+   :value: 203
+
+
+.. py:attribute:: NumberOfDivisionsOnEdges
+   :value: 118
+
+
+.. py:attribute:: NumenSurfaceMesher
+   :value: 236
+
+
+.. py:attribute:: OffsetMorphing
+   :value: 47
+
+
+.. py:attribute:: PartEnclosure
+   :value: 7
+
+
+.. py:attribute:: PartialDefeature
+   :value: 138
+
+
+.. py:attribute:: PartsMerging
+   :value: 135
+
+
+.. py:attribute:: PlaneProjectionMorphing
+   :value: 64
+
+
+.. py:attribute:: PlaybackMorphing
+   :value: 70
+
+
+.. py:attribute:: PostSlicePart
+   :value: 198
+
+
+.. py:attribute:: PrismsAdvanced
+   :value: 84
+
+
+.. py:attribute:: PrismsGeneration
+   :value: 83
+
+
+.. py:attribute:: PyPrimeMeshScript
+   :value: 113
+
+
+.. py:attribute:: PythonScript
+   :value: 112
+
+
+.. py:attribute:: PythonVariable
+   :value: 114
+
+
+.. py:attribute:: QuadBoundaryLayer
+   :value: 78
+
+
+.. py:attribute:: QuadMeshAdvancedOptions
+   :value: 77
+
+
+.. py:attribute:: RecordingMorphing
+   :value: 67
+
+
+.. py:attribute:: RenameZone
+   :value: 37
+
+
+.. py:attribute:: ResolveIntersections
+   :value: 98
+
+
+.. py:attribute:: ResolveSurfaceOverlaps
+   :value: 149
+
+
+.. py:attribute:: ResolveSurfaceOverlaps_MultiTolerances
+   :value: 150
+
+
+.. py:attribute:: RevertSurfaceOrientation
+   :value: 38
+
+
+.. py:attribute:: Revolve
+   :value: 31
+
+
+.. py:attribute:: RotationMorphing
+   :value: 46
+
+
+.. py:attribute:: SALEControlPoints
+   :value: 156
+
+
+.. py:attribute:: SALETrim
+   :value: 182
+
+
+.. py:attribute:: SaveMorphing
+   :value: 69
+
+
+.. py:attribute:: ScalingExtrusion
+   :value: 29
+
+
+.. py:attribute:: SetSOLSH190
+   :value: 18
+
+
+.. py:attribute:: Setup
+   :value: 2
+
+
+.. py:attribute:: SharpAngleFaceRemoval
+   :value: 141
+
+
+.. py:attribute:: ShortEdgeCollapse
+   :value: 140
+
+
+.. py:attribute:: SingleZoneCreation
+   :value: 36
+
+
+.. py:attribute:: SizeFieldEdgeMesher
+   :value: 72
+
+
+.. py:attribute:: SizeFieldMultiZoneSurfaceMesher
+   :value: 87
+
+
+.. py:attribute:: SizeFieldMultiZoneVolumeMesher
+   :value: 89
+
+
+.. py:attribute:: SizeFieldSurfaceMesher
+   :value: 75
+
+
+.. py:attribute:: SizeFieldVolumeMesher
+   :value: 81
+
+
+.. py:attribute:: SizeFieldWrap
+   :value: 108
+
+
+.. py:attribute:: SkewnessValidation
+   :value: 205
+
+
+.. py:attribute:: SlidingConstraintLine
+   :value: 55
+
+
+.. py:attribute:: SlidingConstraintPlane
+   :value: 53
+
+
+.. py:attribute:: SlidingConstraintSurface
+   :value: 54
+
+
+.. py:attribute:: SolderBallCreation
+   :value: 188
+
+
+.. py:attribute:: SolidIGAGeometryImport
+   :value: 176
+
+
+.. py:attribute:: SolidIGAPhysicalSpaceMapping
+   :value: 181
+
+
+.. py:attribute:: SolidIGASolverFileImport
+   :value: 178
+
+
+.. py:attribute:: SolidIGASplineCreation
+   :value: 177
+
+
+.. py:attribute:: SolidIGATetMeshCreation
+   :value: 179
+
+
+.. py:attribute:: SolidIGATetMeshRefinement
+   :value: 180
+
+
+.. py:attribute:: SolidIGATriMeshCreation
+   :value: 240
+
+
+.. py:attribute:: SourceTargetMorphing
+   :value: 62
+
+
+.. py:attribute:: SphericalEnclosure
+   :value: 8
+
+
+.. py:attribute:: SphericalScalingMorphing
+   :value: 44
+
+
+.. py:attribute:: StackableBodiesDetection
+   :value: 153
+
+
+.. py:attribute:: StackerDiagnostics
+   :value: 155
+
+
+.. py:attribute:: StackerVolumeFlattening
+   :value: 115
+
+
+.. py:attribute:: StackerVolumeMeshing
+   :value: 117
+
+
+.. py:attribute:: SurfaceDiagnostics
+   :value: 157
+
+
+.. py:attribute:: SymmetryCyclicRegion
+   :value: 56
+
+
+.. py:attribute:: SymmetryCyclicRegionGenericBoundaries
+   :value: 57
+
+
+.. py:attribute:: TetCollapseValidation
+   :value: 211
+
+
+.. py:attribute:: ThinFaceRemoval
+   :value: 139
+
+
+.. py:attribute:: TopologyCreation
+   :value: 19
+
+
+.. py:attribute:: TopologyDeletion
+   :value: 20
+
+
+.. py:attribute:: TopologyDiagnostics
+   :value: 159
+
+
+.. py:attribute:: TopologyMergeVolumes
+   :value: 230
+
+
+.. py:attribute:: TopologyProtection
+   :value: 144
+
+
+.. py:attribute:: TopologyProtectionMultiZoneMesher
+   :value: 94
+
+
+.. py:attribute:: TopologyValidation
+   :value: 204
+
+
+.. py:attribute:: TransformAligning
+   :value: 61
+
+
+.. py:attribute:: TransformRotation
+   :value: 59
+
+
+.. py:attribute:: TransformSphericalScaling
+   :value: 60
+
+
+.. py:attribute:: TransformTranslation
+   :value: 58
+
+
+.. py:attribute:: TranslationMorphing
+   :value: 45
+
+
+.. py:attribute:: TubeSplitting
+   :value: 167
+
+
+.. py:attribute:: Undefined
+   :value: 0
+
+
+.. py:attribute:: UserNamesAdvancedTopologyDiagnostics
+   :value: 184
+
+
+.. py:attribute:: UserNamesFailedTopology
+   :value: 186
+
+
+.. py:attribute:: UserNamesNewTopology
+   :value: 185
+
+
+.. py:attribute:: UserNamesSolderBall
+   :value: 189
+
+
+.. py:attribute:: UserNamesStackableBodiesDetection
+   :value: 154
+
+
+.. py:attribute:: UserNamesStackerVolumeFlattening
+   :value: 116
+
+
+.. py:attribute:: UserNamesSurfaceDiagnostics
+   :value: 158
+
+
+.. py:attribute:: UserNamesTopologyDiagnostics
+   :value: 160
+
+
+.. py:attribute:: UserNamesVolumetricSizeField
+   :value: 21
+
+
+.. py:attribute:: Verticalize
+   :value: 119
+
+
+.. py:attribute:: VerticalizeAdvanced
+   :value: 120
+
+
+.. py:attribute:: VolumeExtraction
+   :value: 79
+
+
+.. py:attribute:: VolumeSplittingAdvanced
+   :value: 222
+
+
+.. py:attribute:: VolumeSplittingBlend
+   :value: 225
+
+
+.. py:attribute:: VolumeSplittingLoop
+   :value: 224
+
+
+.. py:attribute:: VolumeSplittingPlane
+   :value: 223
+
+
+.. py:attribute:: VolumeSplittingUserNames
+   :value: 221
+
+
+.. py:attribute:: VolumesMerging
+   :value: 35
+
+
+.. py:attribute:: VolumetricSizeFieldBOI
+   :value: 26
+
+
+.. py:attribute:: VolumetricSizeFieldCurvature
+   :value: 24
+
+
+.. py:attribute:: VolumetricSizeFieldLoad
+   :value: 22
+
+
+.. py:attribute:: VolumetricSizeFieldMaxSize
+   :value: 23
+
+
+.. py:attribute:: VolumetricSizeFieldProximity
+   :value: 25
+
+
+.. py:attribute:: VolumetricSizeFieldSave
+   :value: 27
+
+
+.. py:attribute:: WarpingAngleValidation
+   :value: 212
+
+
+.. py:attribute:: WeldCreation
+   :value: 217
+
+
+.. py:attribute:: WrapSpecificSurfaceMesh
+   :value: 76
+
+
+.. py:attribute:: ZoneMaterialAssignment
+   :value: 14
+
+
+.. py:attribute:: ZonePropertiesDeletion
+   :value: 17
+
+
+.. py:attribute:: ZonePropertySetting
+   :value: 16
+
+
+.. py:attribute:: ZoneThicknessAssignment
+   :value: 15
+
+
+
+
+
+
+.. vale on

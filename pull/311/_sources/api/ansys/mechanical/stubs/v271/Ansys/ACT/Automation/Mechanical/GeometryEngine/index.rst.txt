@@ -1,0 +1,130 @@
+.. vale off
+
+
+
+
+
+
+
+
+``GeometryEngine``
+==================================
+
+
+.. py:module:: ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.GeometryEngine
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: GeometryEngine
+.. tab-set::
+
+
+
+
+    .. tab-item:: Classes
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.GeometryEngine.ExtrudeResult`
+            - 
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.GeometryEngine.Loop`
+            - 
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.GeometryEngine.OrientedEdge`
+            - 
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.GeometryEngine.OrientedFace`
+            - 
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.GeometryEngine.Shell`
+            - 
+
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_class"></span> ExtrudeResult</api/ansys/mechanical/stubs/v271/Ansys/ACT/Automation/Mechanical/GeometryEngine/ExtrudeResult>
+    <span class="nf nf-cod-symbol_class"></span> Loop</api/ansys/mechanical/stubs/v271/Ansys/ACT/Automation/Mechanical/GeometryEngine/Loop>
+    <span class="nf nf-cod-symbol_class"></span> OrientedEdge</api/ansys/mechanical/stubs/v271/Ansys/ACT/Automation/Mechanical/GeometryEngine/OrientedEdge>
+    <span class="nf nf-cod-symbol_class"></span> OrientedFace</api/ansys/mechanical/stubs/v271/Ansys/ACT/Automation/Mechanical/GeometryEngine/OrientedFace>
+    <span class="nf nf-cod-symbol_class"></span> Shell</api/ansys/mechanical/stubs/v271/Ansys/ACT/Automation/Mechanical/GeometryEngine/Shell>
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+
+GeometryEngine module.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+
+
+.. vale on

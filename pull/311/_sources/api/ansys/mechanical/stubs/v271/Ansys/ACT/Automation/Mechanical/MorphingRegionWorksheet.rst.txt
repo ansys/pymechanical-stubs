@@ -1,0 +1,273 @@
+.. vale off
+
+
+
+:class:`MorphingRegionWorksheet`
+================================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.MorphingRegionWorksheet(worksheet: Ansys.Common.Interop.DSObjectsAuto.IDSMorphFieldWorksheetDefinition)
+
+   Bases: :py:obj:`object`
+
+
+   
+   A class to manage a list of 'MorphingRegionWorksheetRow'. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: MorphingRegionWorksheet
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Add`
+            - Adds a MorphingRegionWorksheetRow at the end in the worksheet.
+          * - :py:attr:`~Clear`
+            - Removes all the MorphingRegionWorksheetRow items in the definition.
+          * - :py:attr:`~Contains`
+            - Determines whether the worksheet contains a specific MorphingRegionWorksheetRow.
+          * - :py:attr:`~CopyTo`
+            - CopyTo method.
+          * - :py:attr:`~CreateAndAddRow`
+            - Create a MorphingRegionWorksheetRow and add it to the list.
+          * - :py:attr:`~GetEnumerator`
+            - Returns an enumerator that iterates through the worksheet.
+          * - :py:attr:`~IndexOf`
+            - Gives the index where the specified MorphingRegionWorksheetRow exists in the definition.
+          * - :py:attr:`~Insert`
+            - Inserts a MorphingRegionWorksheetRow at a specified index in the definition.
+          * - :py:attr:`~Remove`
+            - Removes an MorphingRegionWorksheetRow from the definition.
+          * - :py:attr:`~RemoveAt`
+            - Removes the MorphingRegionWorksheetRow at a specified index in the definition.
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Count`
+            - Gives the number of MorphingRegionWorksheetRow items in the definition.
+          * - :py:attr:`~IsReadOnly`
+            - Check if the definition is read-only
+          * - :py:attr:`~Item`
+            - Item property.
+
+
+
+
+
+
+
+Property detail
+---------------
+.. py:property:: Count
+   :type: Optional[int]
+
+
+   
+   Gives the number of MorphingRegionWorksheetRow items in the definition.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: IsReadOnly
+   :type: Optional[bool]
+
+
+   
+   Check if the definition is read-only
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: Item
+   :type: Optional[Ansys.ACT.Automation.Mechanical.MorphingRegionWorksheetRow]
+
+
+   
+   Item property.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+
+Method detail
+-------------
+.. py:method:: Add(item: Ansys.ACT.Automation.Mechanical.MorphingRegionWorksheetRow) -> None
+
+.. code-block:: text
+
+   Adds a MorphingRegionWorksheetRow at the end in the worksheet.
+   Usage:
+       MorphingRegionWorksheet.Add(Ansys.ACT.Automation.Mechanical.MorphingRegionWorksheetRow())
+
+..
+       !! processed by numpydoc !!
+
+.. py:method:: Clear() -> None
+
+   
+   Removes all the MorphingRegionWorksheetRow items in the definition.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Contains(item: Ansys.ACT.Automation.Mechanical.MorphingRegionWorksheetRow) -> bool
+
+   
+   Determines whether the worksheet contains a specific MorphingRegionWorksheetRow.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: CopyTo(array: Ansys.ACT.Automation.Mechanical.MorphingRegionWorksheetRow, arrayIndex: int) -> None
+
+   
+   CopyTo method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: CreateAndAddRow() -> Ansys.ACT.Automation.Mechanical.MorphingRegionWorksheetRow
+
+.. code-block:: text
+
+   Create a MorphingRegionWorksheetRow and add it to the list. 
+   Usage:
+       row = MorphingRegionWorksheet.CreateAndAddRow()
+
+..
+       !! processed by numpydoc !!
+
+.. py:method:: GetEnumerator() -> Iterator[Ansys.ACT.Automation.Mechanical.MorphingRegionWorksheetRow]
+
+   
+   Returns an enumerator that iterates through the worksheet.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: IndexOf(item: Ansys.ACT.Automation.Mechanical.MorphingRegionWorksheetRow) -> int
+
+.. code-block:: text
+
+   Gives the index where the specified MorphingRegionWorksheetRow exists in the definition.
+   Returns -1 if the term is not found in the definition.
+
+..
+       !! processed by numpydoc !!
+
+.. py:method:: Insert(index: int, item: Ansys.ACT.Automation.Mechanical.MorphingRegionWorksheetRow) -> None
+
+.. code-block:: text
+
+   Inserts a MorphingRegionWorksheetRow at a specified index in the definition.
+   Returns IndexOutOfRangeException for invalid index.
+   Usage:
+       MorphingRegionWorksheet.Insert(1, Ansys.ACT.Automation.Mechanical.MorphingRegionWorksheetRow())
+
+..
+       !! processed by numpydoc !!
+
+.. py:method:: Remove(item: Ansys.ACT.Automation.Mechanical.MorphingRegionWorksheetRow) -> bool
+
+.. code-block:: text
+
+   Removes an MorphingRegionWorksheetRow from the definition.
+   Usage:
+       MorphingRegionWorksheet.Remove(MorphingRegionWorksheetRow)
+
+..
+       !! processed by numpydoc !!
+
+.. py:method:: RemoveAt(index: int) -> None
+
+.. code-block:: text
+
+   Removes the MorphingRegionWorksheetRow at a specified index in the definition.
+   Returns IndexOutOfRangeException for invalid index.
+
+..
+       !! processed by numpydoc !!
+
+
+
+.. vale on

@@ -1,0 +1,90 @@
+.. vale off
+
+
+
+:class:`AMBuildSequenceStepTimeVolumeAdjustment`
+================================================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.AMBuildSequenceStepTimeVolumeAdjustment(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Specifies the step time volume adjustment.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: AMBuildSequenceStepTimeVolumeAdjustment
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Modified`
+            - 
+          * - :py:attr:`~No`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+          * - :py:attr:`~Yes`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: Modified
+   :value: 3
+
+
+.. py:attribute:: No
+   :value: 2
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+.. py:attribute:: Yes
+   :value: 1
+
+
+
+
+
+
+.. vale on

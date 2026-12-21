@@ -1,0 +1,102 @@
+.. vale off
+
+
+
+
+
+
+
+
+``Scripting``
+=============================
+
+
+.. py:module:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.Scripting
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: Scripting
+.. tab-set::
+
+
+
+
+
+    .. tab-item:: Enums
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.Scripting.EngineType`
+            - Enum used to specifiy what engine type to use for script execution.
+
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_enum"></span> EngineType</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/DataModel/MechanicalEnums/Scripting/EngineType>
+
+
+
+
+
+
+
+
+Description
+-----------
+
+
+Scripting module.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+
+
+.. vale on

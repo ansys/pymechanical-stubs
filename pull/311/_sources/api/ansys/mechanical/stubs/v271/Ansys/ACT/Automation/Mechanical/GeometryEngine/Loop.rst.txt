@@ -1,0 +1,472 @@
+.. vale off
+
+
+
+:class:`Loop`
+=============
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.GeometryEngine.Loop
+              Loop(orientedEdges: Iterable[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge])
+
+   Bases: :py:obj:`object`
+
+
+
+
+.. py:currentmodule:: Loop
+
+Overview
+--------
+
+.. tab-set::
+
+
+   .. tab-item:: Constructors
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Create`
+            - Constructs a loop from an IGeoLoop.
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Add`
+            - Add method.
+          * - :py:attr:`~AddRange`
+            - AddRange method.
+          * - :py:attr:`~AsReadOnly`
+            - AsReadOnly method.
+          * - :py:attr:`~BinarySearch`
+            - BinarySearch method.
+          * - :py:attr:`~Clear`
+            - Clear method.
+          * - :py:attr:`~Contains`
+            - Contains method.
+          * - :py:attr:`~ConvertAll`
+            - ConvertAll method.
+          * - :py:attr:`~CopyTo`
+            - CopyTo method.
+          * - :py:attr:`~Exists`
+            - Exists method.
+          * - :py:attr:`~Find`
+            - Find method.
+          * - :py:attr:`~FindAll`
+            - FindAll method.
+          * - :py:attr:`~FindIndex`
+            - FindIndex method.
+          * - :py:attr:`~FindLast`
+            - FindLast method.
+          * - :py:attr:`~FindLastIndex`
+            - FindLastIndex method.
+          * - :py:attr:`~ForEach`
+            - ForEach method.
+          * - :py:attr:`~GetEnumerator`
+            - GetEnumerator method.
+          * - :py:attr:`~GetRange`
+            - GetRange method.
+          * - :py:attr:`~IndexOf`
+            - IndexOf method.
+          * - :py:attr:`~Insert`
+            - Insert method.
+          * - :py:attr:`~InsertRange`
+            - InsertRange method.
+          * - :py:attr:`~LastIndexOf`
+            - LastIndexOf method.
+          * - :py:attr:`~Remove`
+            - Remove method.
+          * - :py:attr:`~RemoveAll`
+            - RemoveAll method.
+          * - :py:attr:`~RemoveAt`
+            - RemoveAt method.
+          * - :py:attr:`~RemoveRange`
+            - RemoveRange method.
+          * - :py:attr:`~Reverse`
+            - Reverse method.
+          * - :py:attr:`~Sort`
+            - Sort method.
+          * - :py:attr:`~ToArray`
+            - ToArray method.
+          * - :py:attr:`~TrimExcess`
+            - TrimExcess method.
+          * - :py:attr:`~TrueForAll`
+            - TrueForAll method.
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Capacity`
+            - Capacity property.
+          * - :py:attr:`~Count`
+            - Count property.
+          * - :py:attr:`~Item`
+            - Item property.
+
+
+
+
+
+
+
+Property detail
+---------------
+.. py:property:: Capacity
+   :type: Optional[int]
+
+
+   
+   Capacity property.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: Count
+   :type: Optional[int]
+
+
+   
+   Count property.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: Item
+   :type: Optional[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]
+
+
+   
+   Item property.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+
+Method detail
+-------------
+.. py:method:: Add(item: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge) -> None
+
+   
+   Add method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: AddRange(collection: Iterable[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> None
+
+   
+   AddRange method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: AsReadOnly() -> System.Collections.ObjectModel.ReadOnlyCollection[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]
+
+   
+   AsReadOnly method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: BinarySearch(index: int, count: int, item: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge, comparer: System.Collections.Generic.IComparer[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> int
+               BinarySearch(item: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge) -> int
+               BinarySearch(item: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge, comparer: System.Collections.Generic.IComparer[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> int
+
+   
+   BinarySearch method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Clear() -> None
+
+   
+   Clear method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Contains(item: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge) -> bool
+
+   
+   Contains method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: ConvertAll(converter: System.Converter[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge, TOutput]) -> List[TOutput]
+
+   
+   ConvertAll method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: CopyTo(array: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge) -> None
+               CopyTo(index: int, array: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge, arrayIndex: int, count: int) -> None
+               CopyTo(array: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge, arrayIndex: int) -> None
+
+   
+   CopyTo method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Create(geoLoop: Ansys.ACT.Interfaces.Geometry.IGeoLoop) -> Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.Loop
+   :classmethod:
+
+
+   
+   Constructs a loop from an IGeoLoop.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Exists(match: System.Predicate[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> bool
+
+   
+   Exists method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Find(match: System.Predicate[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge
+
+   
+   Find method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: FindAll(match: System.Predicate[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> List[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]
+
+   
+   FindAll method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: FindIndex(match: System.Predicate[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> int
+               FindIndex(startIndex: int, match: System.Predicate[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> int
+               FindIndex(startIndex: int, count: int, match: System.Predicate[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> int
+
+   
+   FindIndex method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: FindLast(match: System.Predicate[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge
+
+   
+   FindLast method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: FindLastIndex(match: System.Predicate[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> int
+               FindLastIndex(startIndex: int, match: System.Predicate[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> int
+               FindLastIndex(startIndex: int, count: int, match: System.Predicate[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> int
+
+   
+   FindLastIndex method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: ForEach(action: System.Action[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> None
+
+   
+   ForEach method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: GetEnumerator() -> List.Enumerator[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]
+
+   
+   GetEnumerator method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: GetRange(index: int, count: int) -> List[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]
+
+   
+   GetRange method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: IndexOf(item: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge) -> int
+               IndexOf(item: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge, index: int) -> int
+               IndexOf(item: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge, index: int, count: int) -> int
+
+   
+   IndexOf method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Insert(index: int, item: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge) -> None
+
+   
+   Insert method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: InsertRange(index: int, collection: Iterable[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> None
+
+   
+   InsertRange method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: LastIndexOf(item: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge) -> int
+               LastIndexOf(item: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge, index: int) -> int
+               LastIndexOf(item: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge, index: int, count: int) -> int
+
+   
+   LastIndexOf method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Remove(item: Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge) -> bool
+
+   
+   Remove method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: RemoveAll(match: System.Predicate[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> int
+
+   
+   RemoveAll method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: RemoveAt(index: int) -> None
+
+   
+   RemoveAt method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: RemoveRange(index: int, count: int) -> None
+
+   
+   RemoveRange method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Reverse() -> None
+               Reverse(index: int, count: int) -> None
+
+   
+   Reverse method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Sort() -> None
+               Sort(comparer: System.Collections.Generic.IComparer[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> None
+               Sort(index: int, count: int, comparer: System.Collections.Generic.IComparer[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> None
+               Sort(comparison: System.Comparison[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> None
+
+   
+   Sort method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: ToArray() -> Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge
+
+   
+   ToArray method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: TrimExcess() -> None
+
+   
+   TrimExcess method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: TrueForAll(match: System.Predicate[Ansys.ACT.Automation.Mechanical.GeometryEngine.EulerOperator.OrientedEdge]) -> bool
+
+   
+   TrueForAll method.
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+.. vale on
