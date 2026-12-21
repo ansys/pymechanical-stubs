@@ -660,18 +660,18 @@ jobs:
       - name: "Install project & doc dependencies"
         run: |
           python -m pip install -e .[doc]
-          mkdir combined-documentation-html
+          mkdir documentation-html
 
       - name: "Download all HTML documentation"
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          pattern: doc/_build/html
-          path: doc/_build/html
+          pattern: documentation-html
+          path: documentation-html
 
       - name: "Compute artifact hash for cache key"
         id: artifact-hash
         run: |
-          hash=$(find doc/_build/html -type f 2>/dev/null | sort | xargs sha256sum | sha256sum | cut -c1-16)
+          hash=$(find documentation-html -type f 2>/dev/null | sort | xargs sha256sum | sha256sum | cut -c1-16)
           echo "hash=${hash}" >> $GITHUB_OUTPUT
 
       - name: "Restore cleaned docs cache"
@@ -679,19 +679,19 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: |
-            doc/_build/html
+            documentation-html
             output
           key: clean-docs-${{ steps.artifact-hash.outputs.hash }}-${{ hashFiles('scripts/**') }}
 
       - name: "Replace Windows apostrophes with single quotes"
         if: steps.cache-cleaned.outputs.cache-hit != 'true'
         run: |
-          python scripts/replace-windows-apostrophes.py --html_api_folder doc/_build/html/api
+          python scripts/replace-windows-apostrophes.py --html_api_folder documentation-html/api
 
       - name: "HTML: Make all hrefs local"
         if: steps.cache-cleaned.outputs.cache-hit != 'true'
         run: |
-          python scripts/fix-href-html.py --api_folder doc/_build/html/api
+          python scripts/fix-href-html.py --api_folder documentation-html/api
 
       - name: "Upload HTML documentation"
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -700,7 +700,7 @@ jobs:
           matrix.python-version == env.MAIN_PYTHON_VERSION
         with:
           name: documentation-html
-          path: doc/_build/html
+          path: documentation-html
           retention-days: 7
 
   doc-deploy-pr:
