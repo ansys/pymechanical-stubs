@@ -1,0 +1,84 @@
+.. vale off
+
+
+
+:class:`SubscopingSelectionType`
+================================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.Common.SubscopingSelectionType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Specifies how the selection for the subscoping is done. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: SubscopingSelectionType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~ExtendToFaces`
+            - 
+          * - :py:attr:`~NoExtension`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: ExtendToFaces
+   :value: 2
+
+
+.. py:attribute:: NoExtension
+   :value: 1
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

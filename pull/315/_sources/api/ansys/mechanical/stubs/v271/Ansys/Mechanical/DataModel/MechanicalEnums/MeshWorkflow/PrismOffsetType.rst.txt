@@ -1,0 +1,90 @@
+.. vale off
+
+
+
+:class:`PrismOffsetType`
+========================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.MeshWorkflow.PrismOffsetType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Specifies the offset method used to define the prism layer thickness.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: PrismOffsetType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~AspectRatio`
+            - 
+          * - :py:attr:`~LastAspectRatio`
+            - 
+          * - :py:attr:`~Undefined`
+            - 
+          * - :py:attr:`~Uniform`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: AspectRatio
+   :value: 2
+
+
+.. py:attribute:: LastAspectRatio
+   :value: 3
+
+
+.. py:attribute:: Undefined
+   :value: 0
+
+
+.. py:attribute:: Uniform
+   :value: 1
+
+
+
+
+
+
+.. vale on

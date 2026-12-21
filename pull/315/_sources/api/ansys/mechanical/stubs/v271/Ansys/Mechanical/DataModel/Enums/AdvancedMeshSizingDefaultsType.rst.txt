@@ -1,0 +1,96 @@
+.. vale off
+
+
+
+:class:`AdvancedMeshSizingDefaultsType`
+=======================================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.AdvancedMeshSizingDefaultsType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   This enumeration defines the types of mesh parameter under Advanced sizing type used in Mechanical Meshing.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: AdvancedMeshSizingDefaultsType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Coarse`
+            - 
+          * - :py:attr:`~Fine`
+            - 
+          * - :py:attr:`~Medium`
+            - 
+          * - :py:attr:`~Uniform`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: Coarse
+   :value: 1
+
+
+.. py:attribute:: Fine
+   :value: 3
+
+
+.. py:attribute:: Medium
+   :value: 2
+
+
+.. py:attribute:: Uniform
+   :value: 4
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

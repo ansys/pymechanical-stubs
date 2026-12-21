@@ -1,0 +1,120 @@
+.. vale off
+
+
+
+:class:`ElementNodeProbeScoping`
+================================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.Graphics.Labels.ElementNodeProbeScoping
+
+   Bases: :py:obj:`object`
+
+
+   
+   This class defines an element-node probe label scoping.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: ElementNodeProbeScoping
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~ElementId`
+            - Gets the element ID of the probe scoping.
+          * - :py:attr:`~NodeId`
+            - Gets the node ID of the probe scoping.
+
+
+
+
+
+
+
+Property detail
+---------------
+.. py:property:: ElementId
+   :type: Optional[int]
+
+
+   
+   Gets the element ID of the probe scoping.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: NodeId
+   :type: Optional[int]
+
+
+   
+   Gets the node ID of the probe scoping.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+
+
+
+.. vale on

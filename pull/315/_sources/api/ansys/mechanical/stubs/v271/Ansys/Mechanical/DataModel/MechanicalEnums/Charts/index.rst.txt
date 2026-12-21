@@ -1,0 +1,120 @@
+.. vale off
+
+
+
+
+
+
+
+
+``Charts``
+==========================
+
+
+.. py:module:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.Charts
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+
+
+.. py:currentmodule:: Charts
+.. tab-set::
+
+    .. tab-item:: Modules
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.Charts.Dataset2D`
+            - Dataset2D module.
+
+
+
+
+
+
+    .. tab-item:: Enums
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.Charts.LegendPosition`
+            - An enum that allows users to control the position of legend being shown on the chart.
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-md-package"></span> Dataset2D</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/DataModel/MechanicalEnums/Charts/Dataset2D/index>
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-cod-symbol_enum"></span> LegendPosition</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/DataModel/MechanicalEnums/Charts/LegendPosition>
+
+
+
+
+
+
+
+
+Description
+-----------
+
+
+Charts module.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+
+
+.. vale on

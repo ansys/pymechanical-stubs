@@ -1,0 +1,261 @@
+.. vale off
+
+
+
+:class:`LicenseCoordinator`
+===========================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.LicenseCoordinator
+
+   Bases: :py:obj:`object`
+
+
+   
+   A coordinator for tuning license usage in Mechanical. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: LicenseCoordinator
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Activate`
+            - Activate method.
+          * - :py:attr:`~ActivateLicenses`
+            - ActivateLicenses method.
+          * - :py:attr:`~Cancel`
+            - Cancel method.
+          * - :py:attr:`~DeactivateLicenses`
+            - Deactivates all licenses. Mechanical will enter Read-Only Mode.
+          * - :py:attr:`~GetAllLegacyLicenses`
+            - GetAllLegacyLicenses method.
+          * - :py:attr:`~GetAllLicenses`
+            - GetAllLicenses method.
+          * - :py:attr:`~GetAllMainLicenses`
+            - GetAllMainLicenses method.
+          * - :py:attr:`~GetLicenseStatus`
+            - GetLicenseStatus method.
+          * - :py:attr:`~MoveLicenseToLocation`
+            - MoveLicenseToLocation method.
+          * - :py:attr:`~Reset`
+            - Reset method.
+          * - :py:attr:`~Save`
+            - Save method.
+          * - :py:attr:`~SetExistingOrder`
+            - SetExistingOrder method.
+          * - :py:attr:`~SetLicenseStatus`
+            - SetLicenseStatus method.
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~AvailableLicenses`
+            - Gets a list of available licenses.
+          * - :py:attr:`~CurrentLicenses`
+            - Gets a list of the currently active licenses.
+
+
+
+
+
+
+
+Property detail
+---------------
+.. py:property:: AvailableLicenses
+   :type: Optional[Iterable[str]]
+
+
+   
+   Gets a list of available licenses.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: CurrentLicenses
+   :type: Optional[Iterable[str]]
+
+
+   
+   Gets a list of the currently active licenses.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+
+Method detail
+-------------
+.. py:method:: Activate(message: str, existing_license_order: List[str], existing_license_status: System.Collections.Generic.Dictionary[str, bool]) -> None
+
+   
+   Activate method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: ActivateLicenses(licenses: str) -> None
+
+   
+   ActivateLicenses method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Cancel() -> None
+
+   
+   Cancel method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: DeactivateLicenses() -> None
+
+.. code-block:: text
+
+   Deactivates all licenses. Mechanical will enter Read-Only Mode.
+   Note: with no active licenses, the Mechanical session will enter Read-Only Mode.
+
+..
+       !! processed by numpydoc !!
+
+.. py:method:: GetAllLegacyLicenses() -> List[str]
+
+   
+   GetAllLegacyLicenses method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: GetAllLicenses() -> List[str]
+
+   
+   GetAllLicenses method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: GetAllMainLicenses() -> List[str]
+
+   
+   GetAllMainLicenses method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: GetLicenseStatus(license_name: str) -> Ansys.Mechanical.DataModel.Enums.LicenseStatus
+
+   
+   GetLicenseStatus method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: MoveLicenseToLocation(license_name: str, pos: int) -> None
+
+   
+   MoveLicenseToLocation method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Reset() -> None
+
+   
+   Reset method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: Save() -> None
+
+   
+   Save method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: SetExistingOrder(existing_license_order: List[str], existing_license_status: System.Collections.Generic.Dictionary[str, bool]) -> None
+
+   
+   SetExistingOrder method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: SetLicenseStatus(license_name: str, status: Ansys.Mechanical.DataModel.Enums.LicenseStatus) -> None
+
+   
+   SetLicenseStatus method.
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+.. vale on

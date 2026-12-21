@@ -1,0 +1,194 @@
+.. vale off
+
+
+
+:class:`ChartDisplayOptions`
+============================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Utilities.Charts.ChartDisplayOptions(variable: Ansys.Common.Interop.DSUtils.IDSChartDisplayOptions)
+
+   Bases: :py:obj:`object`
+
+
+   
+   A class that exposes methods/properties to customize the display settings of a chart.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: ChartDisplayOptions
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~CopySettingsFrom`
+            - Copies the settings used in the input ChartDisplayOptions reference to the ChartDisplayOptions calling this method.
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~LegendPosition`
+            - Gets or sets the position of the legend. The default option is "ProgramControlled".
+          * - :py:attr:`~ShowLegend`
+            - Gets or sets the visibility of the legend.
+          * - :py:attr:`~Title`
+            - Gets or sets the chart title.
+          * - :py:attr:`~TitleFontSize`
+            - Gets or sets the font size of the chart title.
+
+
+
+
+
+
+
+Property detail
+---------------
+.. py:property:: LegendPosition
+   :type: Optional[Ansys.Mechanical.DataModel.MechanicalEnums.Charts.LegendPosition]
+
+
+   
+   Gets or sets the position of the legend. The default option is "ProgramControlled".
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: ShowLegend
+   :type: Optional[bool]
+
+
+   
+   Gets or sets the visibility of the legend.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: Title
+   :type: Optional[str]
+
+
+   
+   Gets or sets the chart title.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: TitleFontSize
+   :type: Optional[int]
+
+
+   
+   Gets or sets the font size of the chart title.
+   An ArgumentException is thrown for values less than 1.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+
+Method detail
+-------------
+.. py:method:: CopySettingsFrom(display_options_original: Ansys.Mechanical.DataModel.Utilities.Charts.ChartDisplayOptions) -> None
+
+   
+   Copies the settings used in the input ChartDisplayOptions reference to the ChartDisplayOptions calling this method.
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+.. vale on

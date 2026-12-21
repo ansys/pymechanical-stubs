@@ -1,0 +1,142 @@
+.. vale off
+
+
+
+:class:`ISupportChartOptions`
+=============================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.ACT.Interfaces.Mechanical.ISupportChartOptions
+
+   Bases: :py:obj:`object`
+
+
+   
+   An interface that provides common functionalities to every object in the Tree that uses the ReadOnlyChart object.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: ISupportChartOptions
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+   .. tab-item:: Methods
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~GetChartAxisDisplayUnit`
+            - GetChartAxisDisplayUnit method.
+          * - :py:attr:`~GetGraphInteractionEvent`
+            - GetGraphInteractionEvent method.
+          * - :py:attr:`~GetNumberOfCharts`
+            - GetNumberOfCharts method.
+          * - :py:attr:`~SetGraphInteractionEvent`
+            - SetGraphInteractionEvent method.
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Charts`
+            - Gets a list of all charts on the object.
+
+
+
+
+
+
+
+Property detail
+---------------
+.. py:property:: Charts
+   :type: Optional[List[Ansys.ACT.Interfaces.Mechanical.IReadOnlyChart]]
+
+
+   
+   Gets a list of all charts on the object.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+
+Method detail
+-------------
+.. py:method:: GetChartAxisDisplayUnit(chart_idx: int, axis_id: int) -> str
+
+   
+   GetChartAxisDisplayUnit method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: GetGraphInteractionEvent(ppEventArgs: Any, chartIndex: int) -> None
+
+   
+   GetGraphInteractionEvent method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: GetNumberOfCharts() -> int
+
+   
+   GetNumberOfCharts method.
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:method:: SetGraphInteractionEvent(pEventArgs: Any, chartIndex: int) -> None
+
+   
+   SetGraphInteractionEvent method.
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+.. vale on
