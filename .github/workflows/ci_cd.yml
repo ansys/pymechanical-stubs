@@ -650,11 +650,14 @@ jobs:
             version_folders=($(find . -maxdepth 1 -type d -name "$combined_folder_name-v[0-9][0-9][0-9]"))
 
             for folder in "${version_folders[@]}"; do
+              echo "Processing folder: $folder"
               if [ -d "$combined_folder_path" ]; then
                   folder_version="${folder##*-}"
                   version_path="api/ansys/mechanical/stubs/${folder_version}"
                   mkdir -p "$combined_folder_path/$version_path"
+                  echo "Copying from $folder/$version_path to $combined_folder_path/$version_path"
                   cp -r $folder/$version_path/* $combined_folder_path/$version_path
+                  echo "Copied contents from $folder/$version_path to $combined_folder_path/$version_path"
               else
                   mkdir -p "$combined_folder_path"
                   echo "$combined_folder_path folder created."
