@@ -68,8 +68,8 @@ PyMechanical Stubs. Release ranges share the same Mechanical version coverage.
    * - 0.2.0
      - 2025 R1 to 2027 R1
 
-Mechanical 2024 R1 is not included in releases 0.1.10 and later.
-Mechanical 2024 R2 is not included in releases 0.2.0 and later.
+Ansys Mechanical 2024 R1 is not included in releases 0.1.10 and later.
+Ansys Mechanical 2024 R2 is not included in releases 0.2.0 and later.
 
 ``clr-stubs`` generate Python stubs for .NET assemblies using pythonnet. These stubs are intended
 to be used by the autocomplete engine of editors like Atom, Sublime, and VS Code, as well as
