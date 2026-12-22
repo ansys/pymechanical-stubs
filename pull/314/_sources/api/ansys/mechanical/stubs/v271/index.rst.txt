@@ -17,8 +17,10 @@ Additional documentation includes the `Scripting in Mechanical Guide <https://an
 as well as the `ACT API Reference Guide <https://ansyshelp.ansys.com/Views/Secured/corp/v271/en/act_ref/act_ref.html>`_.
 The scripting guide contains similar information as the reference guide but provides practical examples of how you use
 the APIs in Mechanical. Whereas, the reference guide offers a complete listing of all supported APIs.
-This documentation serves as a subset of the reference guide offering a focused listing of all supported APIs for Mechanical and
-can also be found on the `Ansys Developer Portal <https://developer.ansys.com/docs/mechanical-api-documentation/api/index.md>`_.
+
+This documentation serves as a subset of the reference guide offering a focused listing of all supported APIs for the most recent
+Mechanical version. See the `Ansys Developer Portal Mechanical API Reference <https://developer.synopsys.com/docs/mechanical/mechanical-scripting-interface/api/index>`_
+for Mechanical 2025 R1 - 2027 R1.
 
 
 
