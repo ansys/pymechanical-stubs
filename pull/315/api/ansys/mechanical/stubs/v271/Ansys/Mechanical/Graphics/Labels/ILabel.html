@@ -2643,10 +2643,6 @@
 </details></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../v261/index.html"><span class="nf nf-md-package"></span>Mechanical 2026 R1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../v252/index.html"><span class="nf nf-md-package"></span>Mechanical 2025 R2</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../v251/index.html"><span class="nf nf-md-package"></span>Mechanical 2025 R1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../v242/index.html"><span class="nf nf-md-package"></span>Mechanical 2024 R2</a></li>
 </ul>
 </div>
 </nav></div>
@@ -2757,14 +2753,14 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content
 <tr class="row-odd"><td><p><a class="reference internal" href="#ILabel.AssociatedObject" title="ILabel.AssociatedObject"><code class="xref py py-attr docutils literal notranslate"><span class="pre">AssociatedObject</span></code></a></p></td>
 <td><p>Gets the associated object.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="../../../ACT/Common/Graphics/Color.html#Color" title="Color"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Color</span></code></a></p></td>
-<td><p>Gets or sets the label’s color.</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#Color" title="Color"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Color</span></code></a></p></td>
+<td><p>Gets or sets the label's color.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#ILabel.Note" title="ILabel.Note"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Note</span></code></a></p></td>
 <td><p>Gets or sets the note on the label. The note refers to user-provided text,</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#ILabel.UserLabelPosition" title="ILabel.UserLabelPosition"><code class="xref py py-attr docutils literal notranslate"><span class="pre">UserLabelPosition</span></code></a></p></td>
-<td><p>Get or sets the label’s position on the screen</p></td>
+<td><p>Get or sets the label's position on the screen</p></td>
 </tr>
 </tbody>
 </table>
@@ -2783,7 +2779,7 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content
 <dl class="py property">
 <dt class="sig sig-object py" id="ILabel.Color">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ILabel.</span></span><span class="sig-name descname"><span class="pre">Color</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../../../ACT/Common/Graphics/Color.html#ansys.mechanical.stubs.v271.Ansys.ACT.Common.Graphics.Color" title="ansys.mechanical.stubs.v271.Ansys.ACT.Common.Graphics.Color"><span class="pre">Ansys.ACT.Common.Graphics.Color</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#ILabel.Color" title="Link to this definition">#</a></dt>
-<dd><p>Gets or sets the label’s color.</p>
+<dd><p>Gets or sets the label's color.</p>
 </dd></dl>
 
 <dl class="py property">
@@ -2793,10 +2789,10 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content
 <div><p>Gets or sets the note on the label. The note refers to user-provided text,
 which is separate from the program-provided information (such as mesh
 entity IDs and result values). Multi-line notes are supported through the
-newline character ‘</p>
+newline character '</p>
 </div></blockquote>
 <dl class="simple">
-<dt>‘. If the note consists of more than 10 lines then only</dt><dd><p>the first 10 will be rendered and “…” will be appended to the 10th line.
+<dt>'. If the note consists of more than 10 lines then only</dt><dd><p>the first 10 will be rendered and “…” will be appended to the 10th line.
 Setting this to None is treated the same way as setting it to an empty string.</p>
 </dd>
 </dl>
@@ -2805,7 +2801,7 @@ Setting this to None is treated the same way as setting it to an empty string.</
 <dl class="py property">
 <dt class="sig sig-object py" id="ILabel.UserLabelPosition">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ILabel.</span></span><span class="sig-name descname"><span class="pre">UserLabelPosition</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><span class="pre">float</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#ILabel.UserLabelPosition" title="Link to this definition">#</a></dt>
-<dd><p>Get or sets the label’s position on the screen
+<dd><p>Get or sets the label's position on the screen
 The position is the tip of the label arrow.
 The position is represented as a double array of size 2,
 Where the first element is the percentage of the x-axis measured from bottom-left.

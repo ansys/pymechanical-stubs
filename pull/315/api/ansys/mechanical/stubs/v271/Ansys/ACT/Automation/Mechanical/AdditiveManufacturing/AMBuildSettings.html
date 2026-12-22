@@ -2643,10 +2643,6 @@
 </details></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../../v261/index.html"><span class="nf nf-md-package"></span>Mechanical 2026 R1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../../v252/index.html"><span class="nf nf-md-package"></span>Mechanical 2025 R2</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../../v251/index.html"><span class="nf nf-md-package"></span>Mechanical 2025 R1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../../v242/index.html"><span class="nf nf-md-package"></span>Mechanical 2024 R2</a></li>
 </ul>
 </div>
 </nav></div>
@@ -3016,7 +3012,7 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <td><p>Gets or sets the material feed rate in volume per time unit determined by layer thickness × weld width × deposition speed. Along with Cluster Volume, it defines cluster time (volume ÷ deposition rate). An exception is thrown if the AMProcessType property is not DirectedEnergyDeposition. An exception is also thrown if the supplied value is less than or equal to 0.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#AMBuildSettings.DataModelObjectCategory" title="AMBuildSettings.DataModelObjectCategory"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DataModelObjectCategory</span></code></a></p></td>
-<td><p>Gets the current DataModelObject’s category.</p></td>
+<td><p>Gets the current DataModelObject's category.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#AMBuildSettings.DepositionThickness" title="AMBuildSettings.DepositionThickness"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DepositionThickness</span></code></a></p></td>
 <td><p>Gets or sets the DepositionThickness.</p></td>
@@ -3067,7 +3063,7 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <td><p>Gets the internal object. For advanced usage only.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#AMBuildSettings.InterpassCoolingConvergenceThreshold" title="AMBuildSettings.InterpassCoolingConvergenceThreshold"><code class="xref py py-attr docutils literal notranslate"><span class="pre">InterpassCoolingConvergenceThreshold</span></code></a></p></td>
-<td><p>Gets or sets the maximum allowed percent change in the layer’s maximum temperature between iterations. Cooling is considered converged when the change is less than or equal to this value. Default is 0.1 (10%). Available when the interpass cooling method is set to TemperatureBased. Applicable only when AMProcessType property is DirectedEnergyDeposition. An exception is thrown if the supplied value is less than 0, or greater than 1.</p></td>
+<td><p>Gets or sets the maximum allowed percent change in the layer's maximum temperature between iterations. Cooling is considered converged when the change is less than or equal to this value. Default is 0.1 (10%). Available when the interpass cooling method is set to TemperatureBased. Applicable only when AMProcessType property is DirectedEnergyDeposition. An exception is thrown if the supplied value is less than 0, or greater than 1.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#AMBuildSettings.InterpassCoolingMaxIterationNumLayer" title="AMBuildSettings.InterpassCoolingMaxIterationNumLayer"><code class="xref py py-attr docutils literal notranslate"><span class="pre">InterpassCoolingMaxIterationNumLayer</span></code></a></p></td>
 <td><p>Gets or sets the upper limit on the number of cooling iterations per layer when using TemperatureBased interpass cooling method. Default is 5. Applicable only when AMProcessType property is DirectedEnergyDeposition. An exception is thrown if the supplied value is less than 1.</p></td>
@@ -3121,7 +3117,7 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <td><p>Gets or sets the preheat temperature on the build plate. An exception is thrown if the supplied value is less than or equal to 0 °C.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#AMBuildSettings.ProcessTemperature" title="AMBuildSettings.ProcessTemperature"><code class="xref py py-attr docutils literal notranslate"><span class="pre">ProcessTemperature</span></code></a></p></td>
-<td><p>Gets or sets the temperature of the feed material as it is exiting the nozzle—usually melting temperature or above. This value automatically defaults to the build material’s melting temperature (or 1000 °C if the melting temperature is not defined). Applicable only when AMProcessType property is DirectedEnergyDeposition. An exception is thrown if the supplied value is less than or equal to 0 °C.</p></td>
+<td><p>Gets or sets the temperature of the feed material as it is exiting the nozzle—usually melting temperature or above. This value automatically defaults to the build material's melting temperature (or 1000 °C if the melting temperature is not defined). Applicable only when AMProcessType property is DirectedEnergyDeposition. An exception is thrown if the supplied value is less than or equal to 0 °C.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#AMBuildSettings.Properties" title="AMBuildSettings.Properties"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Properties</span></code></a></p></td>
 <td><p>Gets the list of properties for this object.</p></td>
@@ -3466,7 +3462,7 @@ inherent strain is enabled and the inherent strain definition is Thermal Strain.
 <dl class="py property">
 <dt class="sig sig-object py" id="AMBuildSettings.DataModelObjectCategory">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">AMBuildSettings.</span></span><span class="sig-name descname"><span class="pre">DataModelObjectCategory</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../../../../Mechanical/DataModel/Enums/DataModelObjectCategory.html#ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory" title="ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory"><span class="pre">Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#AMBuildSettings.DataModelObjectCategory" title="Link to this definition">#</a></dt>
-<dd><p>Gets the current DataModelObject’s category.</p>
+<dd><p>Gets the current DataModelObject's category.</p>
 </dd></dl>
 
 <dl class="py property">
@@ -3578,7 +3574,7 @@ The type returned by the getter is a Quantity.</p>
 <dl class="py property">
 <dt class="sig sig-object py" id="AMBuildSettings.InterpassCoolingConvergenceThreshold">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">AMBuildSettings.</span></span><span class="sig-name descname"><span class="pre">InterpassCoolingConvergenceThreshold</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><span class="pre">float</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#AMBuildSettings.InterpassCoolingConvergenceThreshold" title="Link to this definition">#</a></dt>
-<dd><p>Gets or sets the maximum allowed percent change in the layer’s maximum temperature between iterations. Cooling is considered converged when the change is less than or equal to this value. Default is 0.1 (10%). Available when the interpass cooling method is set to TemperatureBased. Applicable only when AMProcessType property is DirectedEnergyDeposition. An exception is thrown if the supplied value is less than 0, or greater than 1.</p>
+<dd><p>Gets or sets the maximum allowed percent change in the layer's maximum temperature between iterations. Cooling is considered converged when the change is less than or equal to this value. Default is 0.1 (10%). Available when the interpass cooling method is set to TemperatureBased. Applicable only when AMProcessType property is DirectedEnergyDeposition. An exception is thrown if the supplied value is less than 0, or greater than 1.</p>
 </dd></dl>
 
 <dl class="py property">
@@ -3688,7 +3684,7 @@ The type returned by the getter is a Quantity.</p>
 <dl class="py property">
 <dt class="sig sig-object py" id="AMBuildSettings.ProcessTemperature">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">AMBuildSettings.</span></span><span class="sig-name descname"><span class="pre">ProcessTemperature</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../../../../Core/Units/Quantity.html#ansys.mechanical.stubs.v271.Ansys.Core.Units.Quantity" title="ansys.mechanical.stubs.v271.Ansys.Core.Units.Quantity"><span class="pre">Ansys.Core.Units.Quantity</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#AMBuildSettings.ProcessTemperature" title="Link to this definition">#</a></dt>
-<dd><p>Gets or sets the temperature of the feed material as it is exiting the nozzle—usually melting temperature or above. This value automatically defaults to the build material’s melting temperature (or 1000 °C if the melting temperature is not defined). Applicable only when AMProcessType property is DirectedEnergyDeposition. An exception is thrown if the supplied value is less than or equal to 0 °C.</p>
+<dd><p>Gets or sets the temperature of the feed material as it is exiting the nozzle—usually melting temperature or above. This value automatically defaults to the build material's melting temperature (or 1000 °C if the melting temperature is not defined). Applicable only when AMProcessType property is DirectedEnergyDeposition. An exception is thrown if the supplied value is less than or equal to 0 °C.</p>
 </dd></dl>
 
 <dl class="py property">

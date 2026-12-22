@@ -2643,10 +2643,6 @@
 </details></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../v261/index.html"><span class="nf nf-md-package"></span>Mechanical 2026 R1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../v252/index.html"><span class="nf nf-md-package"></span>Mechanical 2025 R2</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../v251/index.html"><span class="nf nf-md-package"></span>Mechanical 2025 R1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../v242/index.html"><span class="nf nf-md-package"></span>Mechanical 2024 R2</a></li>
 </ul>
 </div>
 </nav></div>
@@ -2838,7 +2834,7 @@ Methods</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content">
 <td><p>Run the GroupSimilarObjects action.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#ImagePlane.Import" title="ImagePlane.Import"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Import</span></code></a></p></td>
-<td><p>Sets the image which is rendered to this plane, specified by filePath.  Upon success, ImageFilePath will return filePath.  Upon failure, ImageFilePath will remain unchanged.  Supported file formats include PNG, JPEG, BMP, and GIF.  If this is the first time an image has been set to this image plane and if Width and Height were never modified, the image plane will be automatically sized based on the model’s bounding box, respecting the image’s aspect ratio.</p></td>
+<td><p>Sets the image which is rendered to this plane, specified by filePath.  Upon success, ImageFilePath will return filePath.  Upon failure, ImageFilePath will remain unchanged.  Supported file formats include PNG, JPEG, BMP, and GIF.  If this is the first time an image has been set to this image plane and if Width and Height were never modified, the image plane will be automatically sized based on the model's bounding box, respecting the image's aspect ratio.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#ImagePlane.InitializeLifetimeService" title="ImagePlane.InitializeLifetimeService"><code class="xref py py-attr docutils literal notranslate"><span class="pre">InitializeLifetimeService</span></code></a></p></td>
 <td><p>InitializeLifetimeService method.</p></td>
@@ -2889,13 +2885,13 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <td><p>Gets the list of associated comments.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="CoordinateSystem.html#CoordinateSystem" title="CoordinateSystem"><code class="xref py py-attr docutils literal notranslate"><span class="pre">CoordinateSystem</span></code></a></p></td>
-<td><p>Gets or sets the coordinate system object used for defining the plane’s location and orientation.  This property is restricted to cartesian coordinate systems.</p></td>
+<td><p>Gets or sets the coordinate system object used for defining the plane's location and orientation.  This property is restricted to cartesian coordinate systems.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#ImagePlane.CoordinateSystemVisible" title="ImagePlane.CoordinateSystemVisible"><code class="xref py py-attr docutils literal notranslate"><span class="pre">CoordinateSystemVisible</span></code></a></p></td>
-<td><p>Gets or sets whether the annotation for the image’s coordinate system is rendered.</p></td>
+<td><p>Gets or sets whether the annotation for the image's coordinate system is rendered.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#ImagePlane.DataModelObjectCategory" title="ImagePlane.DataModelObjectCategory"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DataModelObjectCategory</span></code></a></p></td>
-<td><p>Gets the current DataModelObject’s category.</p></td>
+<td><p>Gets the current DataModelObject's category.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#ImagePlane.FlipHorizontally" title="ImagePlane.FlipHorizontally"><code class="xref py py-attr docutils literal notranslate"><span class="pre">FlipHorizontally</span></code></a></p></td>
 <td><p>Gets or sets whether the rendered image on the plane should be flipped horizontally.</p></td>
@@ -2937,10 +2933,10 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <td><p>Parent property.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#ImagePlane.PixelHeight" title="ImagePlane.PixelHeight"><code class="xref py py-attr docutils literal notranslate"><span class="pre">PixelHeight</span></code></a></p></td>
-<td><p>Gets the pixel height of the plane’s image.</p></td>
+<td><p>Gets the pixel height of the plane's image.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#ImagePlane.PixelWidth" title="ImagePlane.PixelWidth"><code class="xref py py-attr docutils literal notranslate"><span class="pre">PixelWidth</span></code></a></p></td>
-<td><p>Gets the pixel width of the plane’s image.</p></td>
+<td><p>Gets the pixel width of the plane's image.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#ImagePlane.Properties" title="ImagePlane.Properties"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Properties</span></code></a></p></td>
 <td><p>Gets the list of properties for this object.</p></td>
@@ -2995,19 +2991,19 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <dl class="py property">
 <dt class="sig sig-object py" id="ImagePlane.CoordinateSystem">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImagePlane.</span></span><span class="sig-name descname"><span class="pre">CoordinateSystem</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="CoordinateSystem.html#ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.CoordinateSystem" title="ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.CoordinateSystem"><span class="pre">Ansys.ACT.Automation.Mechanical.CoordinateSystem</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#ImagePlane.CoordinateSystem" title="Link to this definition">#</a></dt>
-<dd><p>Gets or sets the coordinate system object used for defining the plane’s location and orientation.  This property is restricted to cartesian coordinate systems.</p>
+<dd><p>Gets or sets the coordinate system object used for defining the plane's location and orientation.  This property is restricted to cartesian coordinate systems.</p>
 </dd></dl>
 
 <dl class="py property">
 <dt class="sig sig-object py" id="ImagePlane.CoordinateSystemVisible">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImagePlane.</span></span><span class="sig-name descname"><span class="pre">CoordinateSystemVisible</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><span class="pre">bool</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#ImagePlane.CoordinateSystemVisible" title="Link to this definition">#</a></dt>
-<dd><p>Gets or sets whether the annotation for the image’s coordinate system is rendered.</p>
+<dd><p>Gets or sets whether the annotation for the image's coordinate system is rendered.</p>
 </dd></dl>
 
 <dl class="py property">
 <dt class="sig sig-object py" id="ImagePlane.DataModelObjectCategory">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImagePlane.</span></span><span class="sig-name descname"><span class="pre">DataModelObjectCategory</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../../../Mechanical/DataModel/Enums/DataModelObjectCategory.html#ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory" title="ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory"><span class="pre">Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#ImagePlane.DataModelObjectCategory" title="Link to this definition">#</a></dt>
-<dd><p>Gets the current DataModelObject’s category.</p>
+<dd><p>Gets the current DataModelObject's category.</p>
 </dd></dl>
 
 <dl class="py property">
@@ -3091,13 +3087,13 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <dl class="py property">
 <dt class="sig sig-object py" id="ImagePlane.PixelHeight">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImagePlane.</span></span><span class="sig-name descname"><span class="pre">PixelHeight</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#ImagePlane.PixelHeight" title="Link to this definition">#</a></dt>
-<dd><p>Gets the pixel height of the plane’s image.</p>
+<dd><p>Gets the pixel height of the plane's image.</p>
 </dd></dl>
 
 <dl class="py property">
 <dt class="sig sig-object py" id="ImagePlane.PixelWidth">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ImagePlane.</span></span><span class="sig-name descname"><span class="pre">PixelWidth</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#ImagePlane.PixelWidth" title="Link to this definition">#</a></dt>
-<dd><p>Gets the pixel width of the plane’s image.</p>
+<dd><p>Gets the pixel width of the plane's image.</p>
 </dd></dl>
 
 <dl class="py property">
@@ -3306,7 +3302,7 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <dl class="py method">
 <dt class="sig sig-object py" id="ImagePlane.Import">
 <span class="sig-prename descclassname"><span class="pre">ImagePlane.</span></span><span class="sig-name descname"><span class="pre">Import</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filePath</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span></span><a class="headerlink" href="#ImagePlane.Import" title="Link to this definition">#</a></dt>
-<dd><p>Sets the image which is rendered to this plane, specified by filePath.  Upon success, ImageFilePath will return filePath.  Upon failure, ImageFilePath will remain unchanged.  Supported file formats include PNG, JPEG, BMP, and GIF.  If this is the first time an image has been set to this image plane and if Width and Height were never modified, the image plane will be automatically sized based on the model’s bounding box, respecting the image’s aspect ratio.</p>
+<dd><p>Sets the image which is rendered to this plane, specified by filePath.  Upon success, ImageFilePath will return filePath.  Upon failure, ImageFilePath will remain unchanged.  Supported file formats include PNG, JPEG, BMP, and GIF.  If this is the first time an image has been set to this image plane and if Width and Height were never modified, the image plane will be automatically sized based on the model's bounding box, respecting the image's aspect ratio.</p>
 </dd></dl>
 
 <dl class="py method">

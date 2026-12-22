@@ -2643,10 +2643,6 @@
 </details></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../../v261/index.html"><span class="nf nf-md-package"></span>Mechanical 2026 R1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../../v252/index.html"><span class="nf nf-md-package"></span>Mechanical 2025 R2</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../../v251/index.html"><span class="nf nf-md-package"></span>Mechanical 2025 R1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../../v242/index.html"><span class="nf nf-md-package"></span>Mechanical 2024 R2</a></li>
 </ul>
 </div>
 </nav></div>
@@ -2947,7 +2943,7 @@ Methods</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content">
 <td><p>Gets the Line Search at a given solution step.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#ANSYSAnalysisSettings.GetMaximumIterationsPerSubstep" title="ANSYSAnalysisSettings.GetMaximumIterationsPerSubstep"><code class="xref py py-attr docutils literal notranslate"><span class="pre">GetMaximumIterationsPerSubstep</span></code></a></p></td>
-<td><p>Gets the Maximum Iterations Per Substep at a given solution step. Special values are: ‘-1’ to specify that one iteration is forced per substep and ‘0’ to specify Program Controlled.</p></td>
+<td><p>Gets the Maximum Iterations Per Substep at a given solution step. Special values are: '-1' to specify that one iteration is forced per substep and '0' to specify Program Controlled.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#ANSYSAnalysisSettings.GetMaximumSubsteps" title="ANSYSAnalysisSettings.GetMaximumSubsteps"><code class="xref py py-attr docutils literal notranslate"><span class="pre">GetMaximumSubsteps</span></code></a></p></td>
 <td><p>Gets the Maximum Substeps at a given solution step.</p></td>
@@ -3468,7 +3464,7 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <tr class="row-even"><td><p><a class="reference internal" href="#ANSYSAnalysisSettings.CalculateVolumeEnergy" title="ANSYSAnalysisSettings.CalculateVolumeEnergy"><code class="xref py py-attr docutils literal notranslate"><span class="pre">CalculateVolumeEnergy</span></code></a></p></td>
 <td><p>Gets or sets the CalculateVolumeEnergy.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="../Results/ResultTrackers/CampbellDiagram.html#CampbellDiagram" title="CampbellDiagram"><code class="xref py py-attr docutils literal notranslate"><span class="pre">CampbellDiagram</span></code></a></p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#CampbellDiagram" title="CampbellDiagram"><code class="xref py py-attr docutils literal notranslate"><span class="pre">CampbellDiagram</span></code></a></p></td>
 <td><p>Gets or sets the CampbellDiagram.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#ANSYSAnalysisSettings.CarryOverTimeStep" title="ANSYSAnalysisSettings.CarryOverTimeStep"><code class="xref py py-attr docutils literal notranslate"><span class="pre">CarryOverTimeStep</span></code></a></p></td>
@@ -3586,7 +3582,7 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <td><p>Gets or sets the Damping Ratio which is used to compute the StiffnessCoefficient when StiffnessCoefficientDefineBy is set to DampingVsFrequency. Default: 0.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#ANSYSAnalysisSettings.DataModelObjectCategory" title="ANSYSAnalysisSettings.DataModelObjectCategory"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DataModelObjectCategory</span></code></a></p></td>
-<td><p>Gets the current DataModelObject’s category.</p></td>
+<td><p>Gets the current DataModelObject's category.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#ANSYSAnalysisSettings.DefineBy" title="ANSYSAnalysisSettings.DefineBy"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DefineBy</span></code></a></p></td>
 <td><p>Gets or sets the DefineBy.</p></td>
@@ -3951,7 +3947,7 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <tr class="row-odd"><td><p><a class="reference internal" href="#ANSYSAnalysisSettings.Name" title="ANSYSAnalysisSettings.Name"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Name</span></code></a></p></td>
 <td><p>Name property.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="../NamedSelection.html#NamedSelection" title="NamedSelection"><code class="xref py py-attr docutils literal notranslate"><span class="pre">NamedSelection</span></code></a></p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#NamedSelection" title="NamedSelection"><code class="xref py py-attr docutils literal notranslate"><span class="pre">NamedSelection</span></code></a></p></td>
 <td><p>Gets or sets the objects of type NamedSelection to – Named Selection property in the Output Controls group of Analysis Settings.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#ANSYSAnalysisSettings.NewtonRaphsonOption" title="ANSYSAnalysisSettings.NewtonRaphsonOption"><code class="xref py py-attr docutils literal notranslate"><span class="pre">NewtonRaphsonOption</span></code></a></p></td>
@@ -4752,7 +4748,7 @@ An exception is thrown if the AppBasedSettings is not set to UserDefined.</p>
 <dl class="py property">
 <dt class="sig sig-object py" id="ANSYSAnalysisSettings.DataModelObjectCategory">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ANSYSAnalysisSettings.</span></span><span class="sig-name descname"><span class="pre">DataModelObjectCategory</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../../../../Mechanical/DataModel/Enums/DataModelObjectCategory.html#ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory" title="ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory"><span class="pre">Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#ANSYSAnalysisSettings.DataModelObjectCategory" title="Link to this definition">#</a></dt>
-<dd><p>Gets the current DataModelObject’s category.</p>
+<dd><p>Gets the current DataModelObject's category.</p>
 </dd></dl>
 
 <dl class="py property">
@@ -6691,7 +6687,7 @@ Valid range is [1, N], where N is . An exception is thrown if the value is out-o
 <dl class="py method">
 <dt class="sig sig-object py" id="ANSYSAnalysisSettings.GetMaximumIterationsPerSubstep">
 <span class="sig-prename descclassname"><span class="pre">ANSYSAnalysisSettings.</span></span><span class="sig-name descname"><span class="pre">GetMaximumIterationsPerSubstep</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">stepNumber</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span></span><a class="headerlink" href="#ANSYSAnalysisSettings.GetMaximumIterationsPerSubstep" title="Link to this definition">#</a></dt>
-<dd><p>Gets the Maximum Iterations Per Substep at a given solution step. Special values are: ‘-1’ to specify that one iteration is forced per substep and ‘0’ to specify Program Controlled.</p>
+<dd><p>Gets the Maximum Iterations Per Substep at a given solution step. Special values are: '-1' to specify that one iteration is forced per substep and '0' to specify Program Controlled.</p>
 </dd></dl>
 
 <dl class="py method">

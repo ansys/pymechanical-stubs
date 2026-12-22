@@ -11,9 +11,5 @@ descriptions of the objects, methods, and properties for all namespaces.
    :maxdepth: 3
 
    <span class="nf nf-md-package"></span>Mechanical 2027 R1</api/ansys/mechanical/stubs/v271/index>
-   <span class="nf nf-md-package"></span>Mechanical 2026 R1</api/ansys/mechanical/stubs/v261/index>
-   <span class="nf nf-md-package"></span>Mechanical 2025 R2</api/ansys/mechanical/stubs/v252/index>
-   <span class="nf nf-md-package"></span>Mechanical 2025 R1</api/ansys/mechanical/stubs/v251/index>
-   <span class="nf nf-md-package"></span>Mechanical 2024 R2</api/ansys/mechanical/stubs/v242/index>
 
 .. vale on

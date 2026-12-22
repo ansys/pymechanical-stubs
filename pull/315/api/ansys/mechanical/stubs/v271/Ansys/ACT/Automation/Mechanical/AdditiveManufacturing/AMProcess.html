@@ -2643,10 +2643,6 @@
 </details></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../../v261/index.html"><span class="nf nf-md-package"></span>Mechanical 2026 R1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../../v252/index.html"><span class="nf nf-md-package"></span>Mechanical 2025 R2</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../../v251/index.html"><span class="nf nf-md-package"></span>Mechanical 2025 R1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../../v242/index.html"><span class="nf nf-md-package"></span>Mechanical 2024 R2</a></li>
 </ul>
 </div>
 </nav></div>
@@ -2962,7 +2958,7 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-2-content
 <td><p>Gets the list of associated comments.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#AMProcess.DataModelObjectCategory" title="AMProcess.DataModelObjectCategory"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DataModelObjectCategory</span></code></a></p></td>
-<td><p>Gets the current DataModelObject’s category.</p></td>
+<td><p>Gets the current DataModelObject's category.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#AMProcess.DisplayType" title="AMProcess.DisplayType"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DisplayType</span></code></a></p></td>
 <td><p>Gets or sets the AM Process display type. This controls the associated display when the AM Process object is active in the Mechanical application.</p></td>
@@ -3096,7 +3092,7 @@ Throws an exception if the build settings object is invalid or inaccessible.</p>
 <dl class="py property">
 <dt class="sig sig-object py" id="AMProcess.DataModelObjectCategory">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">AMProcess.</span></span><span class="sig-name descname"><span class="pre">DataModelObjectCategory</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../../../../Mechanical/DataModel/Enums/DataModelObjectCategory.html#ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory" title="ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory"><span class="pre">Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#AMProcess.DataModelObjectCategory" title="Link to this definition">#</a></dt>
-<dd><p>Gets the current DataModelObject’s category.</p>
+<dd><p>Gets the current DataModelObject's category.</p>
 </dd></dl>
 
 <dl class="py property">
@@ -3222,7 +3218,7 @@ is not specified as .</p>
 <dt class="sig sig-object py" id="AMProcess.RepresentativeMaterial">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">AMProcess.</span></span><span class="sig-name descname"><span class="pre">RepresentativeMaterial</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Any</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#AMProcess.RepresentativeMaterial" title="Link to this definition">#</a></dt>
 <dd><p>Get/sets the Representative Material which will be used for calculating heating and cooling time steps in case of multi-material builds only.
-This does not change the bodies’ material assignment. If unsure, choose the material with the lowest thermal diffusivity.
+This does not change the bodies' material assignment. If unsure, choose the material with the lowest thermal diffusivity.
 Throws an exception if the Part Geometry is not set, if all bodies in the Part Geometry share a single material, if the input is not a valid material, or if the material is not assigned to the Part Geometry.</p>
 </dd></dl>
 

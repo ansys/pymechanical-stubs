@@ -36,22 +36,6 @@ Summary
             - Init file for stub generator.
 
 
-          * - :py:obj:`~ansys.mechanical.stubs.v242`
-            - Ansys Mechanical v242 module.
-
-
-          * - :py:obj:`~ansys.mechanical.stubs.v251`
-            - Ansys Mechanical v251 module.
-
-
-          * - :py:obj:`~ansys.mechanical.stubs.v252`
-            - Ansys Mechanical v252 module.
-
-
-          * - :py:obj:`~ansys.mechanical.stubs.v261`
-            - Ansys Mechanical v261 module.
-
-
           * - :py:obj:`~ansys.mechanical.stubs.v271`
             - Ansys Mechanical v271 module.
 
@@ -83,10 +67,6 @@ Summary
    :hidden:
 
     <span class="nf nf-md-package"></span> stub_generator</api/ansys/mechanical/stubs/stub_generator/index>
-    <span class="nf nf-md-package"></span> v242</api/ansys/mechanical/stubs/v242/index>
-    <span class="nf nf-md-package"></span> v251</api/ansys/mechanical/stubs/v251/index>
-    <span class="nf nf-md-package"></span> v252</api/ansys/mechanical/stubs/v252/index>
-    <span class="nf nf-md-package"></span> v261</api/ansys/mechanical/stubs/v261/index>
     <span class="nf nf-md-package"></span> v271</api/ansys/mechanical/stubs/v271/index>
 
 

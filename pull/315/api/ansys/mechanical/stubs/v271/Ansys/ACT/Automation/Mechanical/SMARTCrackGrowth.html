@@ -2643,10 +2643,6 @@
 </details></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../v261/index.html"><span class="nf nf-md-package"></span>Mechanical 2026 R1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../v252/index.html"><span class="nf nf-md-package"></span>Mechanical 2025 R2</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../v251/index.html"><span class="nf nf-md-package"></span>Mechanical 2025 R1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../../../v242/index.html"><span class="nf nf-md-package"></span>Mechanical 2024 R2</a></li>
 </ul>
 </div>
 </nav></div>
@@ -2919,7 +2915,7 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <td><p>Gets or sets the CriticalRate.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="#SMARTCrackGrowth.DataModelObjectCategory" title="SMARTCrackGrowth.DataModelObjectCategory"><code class="xref py py-attr docutils literal notranslate"><span class="pre">DataModelObjectCategory</span></code></a></p></td>
-<td><p>Gets the current DataModelObject’s category.</p></td>
+<td><p>Gets the current DataModelObject's category.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#SMARTCrackGrowth.ElementSizeForCrackFront" title="SMARTCrackGrowth.ElementSizeForCrackFront"><code class="xref py py-attr docutils literal notranslate"><span class="pre">ElementSizeForCrackFront</span></code></a></p></td>
 <td><p>Gets or sets the ElementSizeForCrackFront.</p></td>
@@ -3166,7 +3162,7 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <dl class="py property">
 <dt class="sig sig-object py" id="SMARTCrackGrowth.DataModelObjectCategory">
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">SMARTCrackGrowth.</span></span><span class="sig-name descname"><span class="pre">DataModelObjectCategory</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../../../Mechanical/DataModel/Enums/DataModelObjectCategory.html#ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory" title="ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory"><span class="pre">Ansys.Mechanical.DataModel.Enums.DataModelObjectCategory</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#SMARTCrackGrowth.DataModelObjectCategory" title="Link to this definition">#</a></dt>
-<dd><p>Gets the current DataModelObject’s category.</p>
+<dd><p>Gets the current DataModelObject's category.</p>
 </dd></dl>
 
 <dl class="py property">
@@ -3324,8 +3320,8 @@ Properties</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">SMARTCrackGrowth.</span></span><span class="sig-name descname"><span class="pre">MaximumLimitAngle</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../../../Core/Units/Quantity.html#ansys.mechanical.stubs.v271.Ansys.Core.Units.Quantity" title="ansys.mechanical.stubs.v271.Ansys.Core.Units.Quantity"><span class="pre">Ansys.Core.Units.Quantity</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#SMARTCrackGrowth.MaximumLimitAngle" title="Link to this definition">#</a></dt>
 <dd><p>Gets or sets the maximum kink angle limit. Valid range: 0 to 90 degrees (0 to π/2 radians).
 It defines an upper bound for the kink angle. If the computed angle exceeds this value, the solver clamps it to the specified maximum value.
-This property can be set when the KinkAngleInputType is either ‘MaximumLimitOnly’ or ‘MinimumAndMaximum’.
-Throws an ArgumentException if the type is unsupported, or if the angle is out of valid range, or MaximumLimitAngle is less than MinimumCutOffAngle for the ‘MinimumAndMaximum’ setting.</p>
+This property can be set when the KinkAngleInputType is either 'MaximumLimitOnly' or 'MinimumAndMaximum'.
+Throws an ArgumentException if the type is unsupported, or if the angle is out of valid range, or MaximumLimitAngle is less than MinimumCutOffAngle for the 'MinimumAndMaximum' setting.</p>
 </dd></dl>
 
 <dl class="py property">
@@ -3381,8 +3377,8 @@ Throws an ArgumentException if the type is unsupported, or if the angle is out o
 <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">SMARTCrackGrowth.</span></span><span class="sig-name descname"><span class="pre">MinimumCutOffAngle</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="../../../Core/Units/Quantity.html#ansys.mechanical.stubs.v271.Ansys.Core.Units.Quantity" title="ansys.mechanical.stubs.v271.Ansys.Core.Units.Quantity"><span class="pre">Ansys.Core.Units.Quantity</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><a class="headerlink" href="#SMARTCrackGrowth.MinimumCutOffAngle" title="Link to this definition">#</a></dt>
 <dd><p>Gets or sets the minimum kink angle cut-off. Valid range: 0 to 90 degrees (0 to π/2 radians).
 It defines a lower threshold for kink angle. If the computed angle is less than this value, the solver resets the angle to zero.
-This property can be set when the KinkAngleInputType is either ‘MinimumCutOffOnly’ or ‘MinimumAndMaximum’.
-Throws an ArgumentException if the type is unsupported, or if the angle is out of valid range, or MinimumCutOffAngle is greater than MaximumLimitAngle for the ‘MinimumAndMaximum’ setting.</p>
+This property can be set when the KinkAngleInputType is either 'MinimumCutOffOnly' or 'MinimumAndMaximum'.
+Throws an ArgumentException if the type is unsupported, or if the angle is out of valid range, or MinimumCutOffAngle is greater than MaximumLimitAngle for the 'MinimumAndMaximum' setting.</p>
 </dd></dl>
 
 <dl class="py property">
