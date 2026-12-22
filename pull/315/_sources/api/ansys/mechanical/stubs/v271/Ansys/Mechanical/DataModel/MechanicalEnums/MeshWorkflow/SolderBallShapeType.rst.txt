@@ -1,0 +1,84 @@
+.. vale off
+
+
+
+:class:`SolderBallShapeType`
+============================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.MeshWorkflow.SolderBallShapeType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   This enum specifies the shape of the created solder ball.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: SolderBallShapeType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Sphere`
+            - 
+          * - :py:attr:`~Torus`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: Sphere
+   :value: 1
+
+
+.. py:attribute:: Torus
+   :value: 2
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

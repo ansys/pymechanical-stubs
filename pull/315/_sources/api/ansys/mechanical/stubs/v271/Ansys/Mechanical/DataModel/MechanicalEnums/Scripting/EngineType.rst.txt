@@ -1,0 +1,84 @@
+.. vale off
+
+
+
+:class:`EngineType`
+===================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.Scripting.EngineType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   Enum used to specifiy what engine type to use for script execution.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: EngineType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~CPython`
+            - 
+          * - :py:attr:`~IronPython`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: CPython
+   :value: 2
+
+
+.. py:attribute:: IronPython
+   :value: 1
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

@@ -1,0 +1,96 @@
+.. vale off
+
+
+
+:class:`KinkAngleInputType`
+===========================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.SMARTCrackGrowth.KinkAngleInputType(*args, **kwds)
+
+   Bases: :py:obj:`enum.Enum`
+
+
+   
+   >This enum provides options to specify how KinkAngle limits are defined.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: KinkAngleInputType
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+
+   .. tab-item:: Attributes
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~MaximumLimitOnly`
+            - 
+          * - :py:attr:`~MinimumAndMaximum`
+            - 
+          * - :py:attr:`~MinimumCutOffOnly`
+            - 
+          * - :py:attr:`~ProgramControlled`
+            - 
+          * - :py:attr:`~Unspecified`
+            - 
+
+
+
+
+
+
+
+
+Attribute detail
+----------------
+.. py:attribute:: MaximumLimitOnly
+   :value: 3
+
+
+.. py:attribute:: MinimumAndMaximum
+   :value: 4
+
+
+.. py:attribute:: MinimumCutOffOnly
+   :value: 2
+
+
+.. py:attribute:: ProgramControlled
+   :value: 1
+
+
+.. py:attribute:: Unspecified
+   :value: 0
+
+
+
+
+
+
+.. vale on

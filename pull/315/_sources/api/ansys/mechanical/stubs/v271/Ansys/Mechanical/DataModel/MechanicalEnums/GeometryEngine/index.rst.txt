@@ -1,0 +1,98 @@
+.. vale off
+
+
+
+
+
+
+
+
+``GeometryEngine``
+==================================
+
+
+.. py:module:: ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.GeometryEngine
+
+
+Summary
+-------
+
+
+
+
+
+
+
+
+.. py:currentmodule:: GeometryEngine
+.. tab-set::
+
+    .. tab-item:: Modules
+
+        .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+
+          * - :py:obj:`~ansys.mechanical.stubs.v271.Ansys.Mechanical.DataModel.MechanicalEnums.GeometryEngine.EulerOperator`
+            - EulerOperator module.
+
+
+
+
+
+
+
+
+
+
+
+
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :hidden:
+
+    <span class="nf nf-md-package"></span> EulerOperator</api/ansys/mechanical/stubs/v271/Ansys/Mechanical/DataModel/MechanicalEnums/GeometryEngine/EulerOperator/index>
+
+
+
+
+
+
+
+
+
+
+
+
+Description
+-----------
+
+
+GeometryEngine module.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+..
+    !! processed by numpydoc !!
+
+
+
+
+
+
+.. vale on

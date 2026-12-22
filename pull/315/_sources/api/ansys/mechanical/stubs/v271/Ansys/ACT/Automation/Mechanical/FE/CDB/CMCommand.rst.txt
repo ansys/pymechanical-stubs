@@ -1,0 +1,230 @@
+.. vale off
+
+
+
+:class:`CMCommand`
+==================
+
+.. py:class:: ansys.mechanical.stubs.v271.Ansys.ACT.Automation.Mechanical.FE.CDB.CMCommand(iCMCommand: Ansys.Common.Interop.FEParsePlugin_ANSYS.ICMCommand)
+
+   Bases: :py:obj:`object`
+
+
+   
+   Holds definitions for the CM Command from APDL used in External Model. This command groups geometry items into a component.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+.. py:currentmodule:: CMCommand
+
+Overview
+--------
+
+.. tab-set::
+
+
+
+
+   .. tab-item:: Properties
+
+      .. list-table::
+          :header-rows: 0
+          :widths: auto
+
+          * - :py:attr:`~Cname`
+            - Gets the component name defined in the CM Command.
+          * - :py:attr:`~FullName`
+            - FullName property.
+          * - :py:attr:`~Index`
+            - Gets the command index.
+          * - :py:attr:`~Name`
+            - Gets the command name.
+          * - :py:attr:`~ToCdbCommandString`
+            - Gets the command text formatted as a CDB file entry.
+          * - :py:attr:`~Type`
+            - Gets the label identifying the type of geometry items to be grouped:
+
+
+
+
+
+
+
+Property detail
+---------------
+.. py:property:: Cname
+   :type: Optional[str]
+
+
+   
+   Gets the component name defined in the CM Command. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: FullName
+   :type: Optional[str]
+
+
+   
+   FullName property.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: Index
+   :type: Optional[int]
+
+
+   
+   Gets the command index.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: Name
+   :type: Optional[str]
+
+
+   
+   Gets the command name.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: ToCdbCommandString
+   :type: Optional[Ansys.ACT.Automation.Mechanical.FE.CDB.CdbCommandFormatAndParameter]
+
+
+   
+   Gets the command text formatted as a CDB file entry.
+   Gets the command parameters formatted as a string.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+.. py:property:: Type
+   :type: Optional[str]
+
+
+   
+   Gets the label identifying the type of geometry items to be grouped: 
+   (NODE, ELEM, VOLU…). Refer to MAPDL documentation for more information about the entity type.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ..
+       !! processed by numpydoc !!
+
+
+
+
+
+
+
+.. vale on
