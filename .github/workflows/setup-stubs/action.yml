@@ -84,7 +84,7 @@ runs:
                 else:
                     os.rename(original, renamed)
 
-        mechanical_versions = ["242", "251", "252", "261"]
+        mechanical_versions = ["271"]
         for version in mechanical_versions:
             version_dir = os.path.join(base_path, f"v{version}")
             init_file = os.path.join(version_dir, "__init__.py")
