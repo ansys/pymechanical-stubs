@@ -563,7 +563,7 @@ jobs:
       uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
         path: doc/_build
-        key: doc-build-v${{ matrix.mechanical-revn }}-py${{ matrix.python-version }}-${{ steps.doc-cache-key.outputs.stubs-hash }}-${{ hashFiles('doc/source/**', 'pyproject.toml') }}
+        key: doc-build-v${{ matrix.mechanical-revn }}-py${{ matrix.python-version }}-${{ steps.doc-cache-key.outputs.stubs-hash }}-${{ hashFiles('doc/source/**', 'pyproject.toml', '.github/workflows/ci_cd.yml', '.github/workflows/setup-stubs/**') }}
 
     - name: "Generate HTML documentation"
       if: steps.cache-docs.outputs.cache-hit != 'true'
@@ -604,11 +604,19 @@ jobs:
 
         replace_version_match("doc/_build/html", os.getenv("MECHANICAL_REVN"))
 
+    - name: "Keep only the selected Mechanical documentation"
+      env:
+        MECHANICAL_REVN: ${{ matrix.mechanical-revn }}
+      run: |
+        api_dir="doc/_build/html/api/ansys/mechanical/stubs"
+        test -f "$api_dir/v${MECHANICAL_REVN}/index.html"
+        find "$api_dir" -mindepth 1 -maxdepth 1 -type d -name 'v[0-9][0-9][0-9]' ! -name "v${MECHANICAL_REVN}" -exec rm -rf -- {} +
+
     - name: "Upload version Sphinx HTML documentation"
       uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       if: matrix.python-version == env.MAIN_PYTHON_VERSION
       with:
-        name: documentation-html
+        name: documentation-html-raw
         path: doc/_build/html
         retention-days: 7
 
@@ -665,7 +673,7 @@ jobs:
       - name: "Download all HTML documentation"
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          pattern: documentation-html
+          name: documentation-html-raw
           path: documentation-html
 
       - name: "Compute artifact hash for cache key"
@@ -681,7 +689,7 @@ jobs:
           path: |
             documentation-html
             output
-          key: clean-docs-${{ steps.artifact-hash.outputs.hash }}-${{ hashFiles('scripts/**') }}
+          key: clean-docs-v2-${{ steps.artifact-hash.outputs.hash }}-${{ hashFiles('scripts/**') }}
 
       - name: "Replace Windows apostrophes with single quotes"
         if: steps.cache-cleaned.outputs.cache-hit != 'true'
@@ -706,8 +714,11 @@ jobs:
   doc-deploy-pr:
     name: "Deploy PR documentation"
     runs-on: public-ubuntu-latest-16-cores
-    needs: [clean-docs]
+    needs: [clean-docs, config-matrix]
     if: github.event_name == 'pull_request' && always() && (needs.clean-docs.result == 'success' || needs.clean-docs.result == 'skipped')
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - uses: ansys/actions/doc-deploy-pr@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
@@ -716,6 +727,32 @@ jobs:
           bot-user: ${{ secrets.PYANSYS_CI_BOT_USERNAME }}
           bot-email: ${{ secrets.PYANSYS_CI_BOT_EMAIL }}
           maximum-pr-doc-deployments: 5
+
+      - name: "Check out deployed documentation"
+        if: github.event.action != 'closed' && needs.clean-docs.result == 'success'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: gh-pages
+
+      - name: "Remove obsolete Mechanical versions from PR preview"
+        if: github.event.action != 'closed' && needs.clean-docs.result == 'success'
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          MECHANICAL_REVN: ${{ fromJSON(needs.config-matrix.outputs.doc-build-matrix).mechanical-revn[0] }}
+        run: |
+          api_dir="pull/${PR_NUMBER}/api/ansys/mechanical/stubs"
+          if [ ! -f "$api_dir/v${MECHANICAL_REVN}/index.html" ]; then
+            echo "Selected documentation was not deployed; skipping cleanup."
+            exit 0
+          fi
+          find "$api_dir" -mindepth 1 -maxdepth 1 -type d -name 'v[0-9][0-9][0-9]' ! -name "v${MECHANICAL_REVN}" -exec rm -rf -- {} +
+          git config user.name "${{ secrets.PYANSYS_CI_BOT_USERNAME }}"
+          git config user.email "${{ secrets.PYANSYS_CI_BOT_EMAIL }}"
+          git add -A -- "$api_dir"
+          if ! git diff --cached --quiet; then
+            git commit -m "Remove obsolete PR documentation versions [skip ci]"
+            git push origin HEAD:gh-pages
+          fi
 
   release:
     runs-on: ubuntu-latest
