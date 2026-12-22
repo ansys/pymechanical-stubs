@@ -45,12 +45,12 @@ Overview
 
 PyMechanical Stubs generates ``__init__.py`` files from assembly files in the Mechanical
 application to create python files that can be used for autocomplete with PyMechanical.
-Stubs are generated for each version of Mechanical, starting with 2024 R1.
+Stubs are generated for each version of Ansys Mechanical, starting with 2024 R1.
 
-The following table shows which Mechanical versions are available in each release of
-PyMechanical Stubs. Release ranges share the same Mechanical version coverage.
+The following table shows which Ansys Mechanical versions are available in each release of
+PyMechanical Stubs. Release ranges share the same Ansys Mechanical version coverage.
 
-.. list-table:: Mechanical versions by PyMechanical Stubs release
+.. list-table:: Ansys Mechanical versions by PyMechanical Stubs release
    :header-rows: 1
 
    * - PyMechanical Stubs release
