@@ -31,7 +31,7 @@ DEFAULT_API_FOLDER = "doc/_build/html/api"
 
 
 def fix_hrefs(api_dir):
-    """Update the markdown file with local href paths if necessary."""
+    """Update the html file with local href paths if necessary."""
     for root, dirs, files in os.walk(api_dir, topdown=True):
         for file in files:
             # If the html file is not index.html
@@ -68,7 +68,7 @@ def fix_hrefs(api_dir):
 
 def main():
     """Fix hrefs to be local hrefs."""
-    parser = argparse.ArgumentParser(description="Create table of contents from html files.")
+    parser = argparse.ArgumentParser(description="Fix hrefs to be local hrefs in the html files.")
     parser.add_argument(
         "--api_folder",
         type=str,
