@@ -35,9 +35,9 @@ def fix_hrefs(api_dir):
     """Update the markdown file with local href paths and remove ansys.mechanical.stubs from class name."""
     for root, dirs, files in os.walk(api_dir, topdown=True):
         for file in files:
-            # If the html file is not index.html
+            # If the markdown file is not index.md
             if ("index.md" not in file) and ("md" in file):
-                # The full path to the html file
+                # The full path to the markdown file
                 full_file_path = Path(root) / Path(file)
 
                 # | [`DataType`](../../../../v242/Ansys/Mechanical/Interfaces/IReadOnlyDataSeries.md#IReadOnlyDataSeries.DataType)
@@ -62,7 +62,9 @@ def fix_hrefs(api_dir):
 
 def main():
     """Fix hrefs to be local hrefs."""
-    parser = argparse.ArgumentParser(description="Create table of contents from html files.")
+    parser = argparse.ArgumentParser(
+        description="Fix hrefs to be local hrefs in the markdown files."
+    )
     parser.add_argument(
         "--api_folder",
         type=str,

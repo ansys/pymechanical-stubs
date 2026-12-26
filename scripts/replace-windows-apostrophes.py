@@ -20,7 +20,7 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
 
-"""Update the html file with local href paths if necessary."""
+"""Replace Windows apostrophes in the html and markdown files."""
 
 import argparse
 import fileinput
@@ -32,7 +32,7 @@ DEFAULT_MARKDOWN_API_FOLDER = "doc/_build/markdown/api"
 
 
 def replace_windows_apostrophes(api_dir):
-    """Update the markdown file with local href paths if necessary."""
+    """Replace Windows apostrophes in the files in the API directory."""
     for root, dirs, files in os.walk(api_dir, topdown=True):
         for file in files:
             # The full path to the html file
@@ -47,8 +47,10 @@ def replace_windows_apostrophes(api_dir):
 
 
 def main():
-    """Fix hrefs to be local hrefs."""
-    parser = argparse.ArgumentParser(description="Create table of contents from html files.")
+    """Replace Windows apostrophes in the html and markdown API folders."""
+    parser = argparse.ArgumentParser(
+        description="Replace Windows apostrophes in the html and markdown files."
+    )
     parser.add_argument(
         "--html_api_folder",
         type=str,
